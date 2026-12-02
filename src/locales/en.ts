@@ -79,7 +79,7 @@ export const en = {
     titleLine2: "Then I build it.",
     intro: "I'm Gianna Russo, a",
     roles: ["React Native Developer", "Front-End Developer", "UI Designer"],
-    tagline: "7 years designing apps in Figma and building them for mobile and web.",
+    tagline: "7 years turning my own Figma designs into production apps with React Native, React and TypeScript.",
     primaryCta: "See my work",
     secondaryCta: "Download CV",
   },
