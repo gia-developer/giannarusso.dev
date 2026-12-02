@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
+import { useEffect, useRef, useState, type KeyboardEvent as ReactKeyboardEvent, type PointerEvent as ReactPointerEvent } from "react";
 import { CANVAS_ZOOM, DESIGN_FRAMES, MOBILE_FRAME_SCALE } from "../constants";
 import { useLanguage } from "../i18n/LanguageContext";
 import type { CanvasPin, CanvasTool, CanvasView, DesignFrame, FramePlacement } from "../types";
@@ -75,6 +75,12 @@ export const CanvasBoard = ({ desktop, onOpen }: CanvasBoardProps) => {
     );
   };
 
+  const handleFrameKey = (event: ReactKeyboardEvent<HTMLElement>, frame: DesignFrame) => {
+    if (event.key !== "Enter" && event.key !== " ") return;
+    event.preventDefault();
+    onOpen(frame);
+  };
+
   const handleBoardDown = (event: ReactPointerEvent<HTMLDivElement>) => {
     const board = boardRef.current;
     if (!board) return;
@@ -128,9 +134,13 @@ export const CanvasBoard = ({ desktop, onOpen }: CanvasBoardProps) => {
           const placement = placements[frame.id];
           const isDragging = dragging === frame.id;
           return (
-            <figure
+            <div
               key={frame.id}
+              role="button"
+              tabIndex={0}
+              aria-label={copy.frames[frame.id]}
               onPointerDown={(event) => handleFrameDown(event, frame)}
+              onKeyDown={(event) => handleFrameKey(event, frame)}
               className={`group/frame absolute select-none touch-none ${isDragging ? "" : "transition-transform duration-300 ease-soft"}`}
               style={{
                 left: placement.x,
@@ -139,19 +149,19 @@ export const CanvasBoard = ({ desktop, onOpen }: CanvasBoardProps) => {
                 transform: `rotate(${placement.rotation}deg) scale(${isDragging ? 1.04 : 1})`,
               }}
             >
-              <figcaption className="label-mono mb-2 hidden text-ink-600 group-hover/frame:text-periwinkle-400 lg:block">
+              <p className="label-mono mb-2 hidden text-ink-600 group-hover/frame:text-lavender-600 lg:block">
                 {copy.frames[frame.id]}
-              </figcaption>
+              </p>
               <img
                 src={frame.image}
-                alt={copy.frames[frame.id]}
+                alt=""
                 draggable={false}
                 width={frame.width * frameScale}
                 height={frame.height * frameScale}
                 className={`block rounded-[20px] object-cover outline-2 outline-transparent transition-shadow duration-300 group-hover/frame:outline-periwinkle-400 ${isDragging ? "shadow-float" : "shadow-soft"}`}
                 style={{ width: frame.width * frameScale, height: frame.height * frameScale }}
               />
-            </figure>
+            </div>
           );
         })}
         {pins.map((pin) => (
@@ -167,7 +177,7 @@ export const CanvasBoard = ({ desktop, onOpen }: CanvasBoardProps) => {
               suppressContentEditableWarning
               data-placeholder={copy.pinPlaceholder}
               ref={(node) => node?.focus()}
-              className="min-w-[130px] max-w-[220px] cursor-text rounded-[14px] border border-ink-100 bg-white px-3 py-2 text-sm shadow-soft outline-none empty:before:text-ink-400 empty:before:content-[attr(data-placeholder)]"
+              className="min-w-[130px] max-w-[220px] cursor-text rounded-[14px] border border-ink-100 bg-white px-3 py-2 text-sm shadow-soft outline-none empty:before:text-ink-600 empty:before:content-[attr(data-placeholder)]"
             />
           </div>
         ))}

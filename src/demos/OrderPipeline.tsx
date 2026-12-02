@@ -48,13 +48,13 @@ export const OrderPipeline = () => {
           <b className="font-semibold">{copy.order}</b>
           <small className="block text-sm text-ink-600">{copy.orderNote}</small>
         </div>
-        <span className="label-mono rounded-full bg-lavender-100 px-3 py-1 text-lavender-600">{copy.stages[current].name}</span>
+        <span className="label-mono rounded-full bg-lavender-100 px-3 py-1 text-navy-800">{copy.stages[current].name}</span>
       </div>
       <ol className="grid grid-cols-4 gap-1.5">
         {PIPELINE_STAGES.map((stage, index) => (
           <li
             key={stage}
-            className={`flex min-w-0 flex-col gap-2 text-[11px] font-semibold min-[360px]:text-[13px] transition-colors duration-300 sm:text-sm ${index <= step ? "text-ink-900" : "text-ink-400"}`}
+            className={`flex min-w-0 flex-col gap-2 text-[11px] font-semibold min-[360px]:text-[13px] transition-colors duration-300 sm:text-sm ${index <= step ? "text-ink-900" : "text-ink-600"}`}
           >
             <i className={`h-1.5 rounded-full transition-colors duration-500 ease-soft ${index <= step ? "bg-lavender-600" : "bg-ink-100"}`} />
             {copy.stages[stage].name}
@@ -66,7 +66,7 @@ export const OrderPipeline = () => {
           <li key={`${entry.stage}-${entry.minutes}`} className="flex animate-pop items-center gap-3 text-sm">
             <i className="size-2.5 flex-none rounded-full bg-neon-600" />
             <span className="grow">{copy.stages[entry.stage].log}</span>
-            <em className="label-mono not-italic text-ink-400">{formatTime(entry.minutes)}</em>
+            <em className="label-mono not-italic text-ink-600">{formatTime(entry.minutes)}</em>
           </li>
         ))}
       </ul>

@@ -10,7 +10,7 @@ export const Nav = () => {
 
   return (
     <header className="fixed left-1/2 top-4 z-50 w-[min(1240px,calc(100%-32px))] -translate-x-1/2 lg:top-5">
-      <nav className="glass flex items-center justify-between gap-4 rounded-full py-2.5 pl-6 pr-3">
+      <nav aria-label={t.nav.primary} className="glass flex items-center justify-between gap-4 rounded-full py-2.5 pl-6 pr-3">
         <a href="#top" className="flex items-center gap-2 text-xl font-semibold tracking-[-0.01em]">
           <i className="size-2.5 rounded-full border-[1.5px] border-ink-900 bg-neon-400" />
           gianna

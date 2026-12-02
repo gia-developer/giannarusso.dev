@@ -115,7 +115,7 @@ export const ContactForm = () => {
                   disabled={sending}
                   aria-pressed={topic === index}
                   onClick={() => setTopic(index)}
-                  className={`label-mono rounded-full border px-3 py-1.5 transition-colors duration-200 ${topic === index ? "border-lavender-600 bg-lavender-100 text-lavender-600" : "border-ink-100 bg-white text-ink-600"}`}
+                  className={`label-mono rounded-full border px-3 py-1.5 transition-colors duration-200 ${topic === index ? "border-lavender-600 bg-lavender-100 text-navy-800" : "border-ink-100 bg-white text-ink-600"}`}
                 >
                   {item}
                 </button>

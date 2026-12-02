@@ -71,6 +71,8 @@ export const en = {
     contact: "Contact",
     menu: "Menu",
     language: "Switch to Spanish",
+    skip: "Skip to content",
+    primary: "Main",
   },
   hero: {
     status: "Open to freelance",

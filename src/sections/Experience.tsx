@@ -35,7 +35,7 @@ export const Experience = () => {
                             <li
                               className={`inline-flex items-center gap-2 rounded-full border py-[5px] pl-2.5 pr-3 text-sm font-semibold transition-transform duration-300 ease-soft group-hover:-translate-y-0.5 ${isLast ? "border-bubblegum-100 bg-bubblegum-100" : "border-ink-100 bg-white"}`}
                             >
-                              <span className="label-mono whitespace-nowrap text-[11px] text-ink-400">{step.date}</span>
+                              <span className="label-mono whitespace-nowrap text-[11px] text-ink-600">{step.date}</span>
                               {step.role}
                             </li>
                             {!isLast && (
