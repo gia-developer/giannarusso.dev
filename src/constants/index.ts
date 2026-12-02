@@ -1,0 +1,126 @@
+import type { AwardMeta, DesignFrame, JobMeta, LessonSeed, SectionId } from "../types";
+
+export const SECTION_IDS: SectionId[] = ["about", "work", "experience", "stack", "ui-design", "contact"];
+
+export const LINKS = {
+  x: "https://x.com/airulopoda_GBR",
+  github: "https://github.com/gia-developer",
+  linkedin: "https://www.linkedin.com/in/gianna-russo/",
+  behance: "https://www.behance.net/gianna-russo",
+  behancePeekapay: "https://www.behance.net/gallery/258546321/Peekapay-Mobile-App-Brand-Identity",
+  behancePlumi: "https://www.behance.net/gallery/258679067/Plumi-Credit-Card-Checkout-Brand-Identity",
+  cv: "/cv.pdf",
+};
+
+export const GITHUB_USER = "gia-developer";
+
+export const CONTRIBUTIONS_URL = `https://github-contributions-api.jogruber.de/v4/${GITHUB_USER}?y=last`;
+
+export const FORM_ENDPOINT: string = import.meta.env.VITE_FORM_ENDPOINT ?? "";
+
+export const ROLE_INTERVAL_MS = 1800;
+
+export const EASE_SOFT = [0.2, 0.8, 0.2, 1] as const;
+
+export const JOBS: JobMeta[] = [
+  { id: "hpa", dot: "bg-lavender-400", current: true },
+  { id: "beeping", dot: "bg-bubblegum-400" },
+  { id: "buydepa", dot: "bg-periwinkle-400" },
+  { id: "motelnow", dot: "bg-cloud-400" },
+  { id: "forma", dot: "bg-neon-400" },
+  { id: "freelance", dot: "bg-lavender-100" },
+  { id: "utopix", dot: "bg-ink-100" },
+];
+
+export const AWARDS: AwardMeta[] = [
+  { id: "globant", badge: "bg-neon-400" },
+  { id: "davinci100", badge: "bg-bubblegum-400" },
+  { id: "davinci50", badge: "bg-cloud-400" },
+];
+
+export const DESIGN_STACK = ["Figma", "UI Design", "Graphic Design", "Illustrator", "Photoshop", "Brand manuals"];
+
+export const CODE_STACK = [
+  "React Native",
+  "React",
+  "JavaScript",
+  "TypeScript",
+  "HTML",
+  "CSS",
+  "SASS",
+  "Less",
+  "Tailwind",
+  "Silverstripe",
+  "PHP",
+  "MySQL",
+  "Git",
+  "Jira",
+  "Scrum",
+  "Agile methodologies",
+];
+
+export const CONTRIBUTION_LEVELS = ["bg-ink-100", "bg-lavender-100", "bg-lavender-400", "bg-lavender-500", "bg-lavender-600"];
+
+export const LESSONS: LessonSeed[] = [
+  { id: "efi", thumb: "bg-lavender-600", downloaded: true, watched: 60 },
+  { id: "engine", thumb: "bg-periwinkle-400", downloaded: true, watched: 0 },
+  { id: "wiring", thumb: "bg-bubblegum-400", downloaded: false, watched: 0 },
+];
+
+export const LESSON_STEP = 35;
+
+export const PIPELINE_STAGES = ["received", "picked", "packed", "shipped"] as const;
+
+export const STEPPER_LIMITS = { min: 1, max: 12, initial: 3 };
+
+export const CANVAS_ZOOM = { min: 0.5, max: 1.5, step: 0.25 };
+
+export const MOBILE_FRAME_SCALE = 0.6;
+
+export const DESIGN_FRAMES: DesignFrame[] = [
+  {
+    id: "peekapayCover",
+    image: "/img/peekapay-cover.jpg",
+    link: LINKS.behancePeekapay,
+    width: 300,
+    height: 235,
+    desktop: { x: 60, y: 100, rotation: -3 },
+    mobile: { x: 14, y: 70, rotation: -3 },
+  },
+  {
+    id: "peekapaySignup",
+    image: "/img/peekapay-signup.jpg",
+    link: null,
+    width: 170,
+    height: 368,
+    desktop: { x: 420, y: 70, rotation: 0 },
+    mobile: { x: 226, y: 60, rotation: 0 },
+  },
+  {
+    id: "plumiCheckout",
+    image: "/img/plumi-checkout.jpg",
+    link: LINKS.behancePlumi,
+    width: 300,
+    height: 208,
+    desktop: { x: 650, y: 110, rotation: 3 },
+    mobile: { x: 18, y: 262, rotation: 3 },
+  },
+  {
+    id: "plumiIcon",
+    image: "/img/plumi-icon.jpg",
+    link: null,
+    width: 240,
+    height: 180,
+    desktop: { x: 930, y: 70, rotation: -4 },
+    mobile: { x: 186, y: 330, rotation: -4 },
+  },
+  {
+    id: "peekapayPeek",
+    image: "/img/peekapay-peek.jpg",
+    link: null,
+    width: 320,
+    height: 180,
+    desktop: { x: 860, y: 360, rotation: 5 },
+    mobile: { x: 70, y: 432, rotation: 5 },
+  },
+];
