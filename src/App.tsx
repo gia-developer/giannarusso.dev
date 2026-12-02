@@ -1,5 +1,7 @@
 import { MotionConfig } from "motion/react";
 import { Nav } from "./components/Nav";
+import { SkipLink } from "./components/SkipLink";
+import { MAIN_ID } from "./constants";
 import { LanguageProvider } from "./i18n/LanguageContext";
 import { About } from "./sections/About";
 import { Contact } from "./sections/Contact";
@@ -12,8 +14,9 @@ import { Work } from "./sections/Work";
 export const App = () => (
   <LanguageProvider>
     <MotionConfig reducedMotion="user">
+      <SkipLink />
       <Nav />
-      <main>
+      <main id={MAIN_ID} tabIndex={-1} className="outline-none">
         <Hero />
         <About />
         <Work />

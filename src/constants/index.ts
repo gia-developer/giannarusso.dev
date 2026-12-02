@@ -1,5 +1,7 @@
 import type { AwardMeta, DesignFrame, JobMeta, LessonSeed, SectionId } from "../types";
 
+export const MAIN_ID = "main";
+
 export const SECTION_IDS: SectionId[] = ["about", "work", "experience", "stack", "ui-design", "contact"];
 
 export const LINKS = {

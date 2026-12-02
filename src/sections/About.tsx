@@ -19,7 +19,7 @@ export const About = () => {
           </Reveal>
         </div>
         <Reveal className="flex flex-col gap-4" delay={0.1}>
-          <p className="label-mono text-ink-400">{copy.awardsLabel}</p>
+          <p className="label-mono text-ink-600">{copy.awardsLabel}</p>
           {AWARDS.map((award) => {
             const item = copy.awards[award.id];
             return (

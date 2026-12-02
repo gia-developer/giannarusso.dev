@@ -47,6 +47,20 @@ Settings in Cloudflare:
 - Email Routing enabled on `giannarusso.dev`, with the inbox that receives messages added as a verified destination address.
 - `CONTACT_TO` secret with that inbox: `npx wrangler secret put CONTACT_TO`.
 - `CONTACT_FROM` in `wrangler.jsonc`, an address on `giannarusso.dev`.
+- Email Sending onboarded for `giannarusso.dev`, so messages are signed with SPF, DKIM and DMARC.
+- Web Analytics enabled for the `giannarusso.dev` hostname with automatic setup. It is cookieless and needs no code.
+
+## Campaign links
+
+Links shared outside the site carry UTM parameters so each channel can be told apart:
+
+```
+https://giannarusso.dev/?utm_source=x&utm_medium=social&utm_campaign=launch
+```
+
+## Share assets
+
+`public/og.png` (1200 × 630) is the link preview, and `public/favicon.ico`, `public/favicon-32.png` and `public/apple-touch-icon.png` are the icons.
 
 ## Fonts
 

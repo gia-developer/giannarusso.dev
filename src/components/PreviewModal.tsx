@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from "motion/react";
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { EASE_SOFT } from "../constants";
 import { useLanguage } from "../i18n/LanguageContext";
 import type { DesignFrame } from "../types";
@@ -13,24 +13,32 @@ type PreviewModalProps = {
 export const PreviewModal = ({ frame, onClose }: PreviewModalProps) => {
   const { t } = useLanguage();
   const copy = t.uiDesign;
+  const dialogRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (!frame) return;
+    const opener = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    dialogRef.current?.focus();
     const handleKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") onClose();
     };
     window.addEventListener("keydown", handleKey);
-    return () => window.removeEventListener("keydown", handleKey);
+    return () => {
+      window.removeEventListener("keydown", handleKey);
+      opener?.focus();
+    };
   }, [frame, onClose]);
 
   return (
     <AnimatePresence>
       {frame && (
         <motion.div
+          ref={dialogRef}
+          tabIndex={-1}
           role="dialog"
           aria-modal
           aria-label={copy.frames[frame.id]}
-          className="fixed inset-0 z-[100] grid place-items-center bg-ink-900/35 p-4 backdrop-blur-md"
+          className="fixed inset-0 z-[100] grid place-items-center bg-ink-900/35 outline-none p-4 backdrop-blur-md"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}

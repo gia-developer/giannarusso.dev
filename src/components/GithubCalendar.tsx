@@ -53,7 +53,7 @@ export const GithubCalendar = () => {
           ))}
         </div>
       </div>
-      <p className="label-mono flex items-center gap-1.5 text-ink-400">
+      <p className="label-mono flex items-center gap-1.5 text-ink-600">
         {copy.less}
         {CONTRIBUTION_LEVELS.map((level) => (
           <i key={level} className={`size-3 rounded-[3px] ${level}`} />

@@ -16,7 +16,7 @@ type FormFieldProps = {
 };
 
 const BASE =
-  "rounded-2xl border bg-ink-50 px-4 py-3.5 font-sans text-base normal-case tracking-normal text-ink-900 outline-none transition placeholder:text-ink-400 disabled:opacity-60";
+  "rounded-2xl border bg-ink-50 px-4 py-3.5 font-sans text-base normal-case tracking-normal text-ink-900 outline-none transition placeholder:text-ink-600 disabled:opacity-60";
 
 const TONES = {
   ok: "border-ink-100 focus:border-lavender-600 focus:shadow-[0_0_0_4px_var(--color-lavender-100)]",

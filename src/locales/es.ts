@@ -71,6 +71,8 @@ export const es: Dictionary = {
     contact: "Contacto",
     menu: "Menú",
     language: "Cambiar a inglés",
+    skip: "Ir al contenido",
+    primary: "Principal",
   },
   hero: {
     status: "Disponible para freelance",
