@@ -16,7 +16,11 @@ export const GITHUB_USER = "gia-developer";
 
 export const CONTRIBUTIONS_URL = `https://github-contributions-api.jogruber.de/v4/${GITHUB_USER}?y=last`;
 
-export const FORM_ENDPOINT: string = import.meta.env.VITE_FORM_ENDPOINT ?? "";
+export const FORM_ENDPOINT = "/api/contact";
+
+export const FORM_LIMITS = { name: 100, email: 200, message: 5000 };
+
+export const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export const ROLE_INTERVAL_MS = 1800;
 

@@ -23,6 +23,8 @@
   --color-ink-400: #9aa1bd;
   --color-ink-600: #5b6385;
   --color-ink-900: #141a3a;
+  --color-rose-50: #fdeef5;
+  --color-rose-600: #c43a7a;
 
   --font-sans: "Allo", system-ui, sans-serif;
   --font-display: "Instrument Serif", Georgia, serif;
@@ -41,6 +43,7 @@
   --animate-blink: blink 1.4s infinite;
   --animate-nudge: nudge 2.4s var(--ease-soft) infinite;
   --animate-pop: pop 0.4s var(--ease-soft);
+  --animate-spin-slow: spin 0.9s linear infinite;
 
   @keyframes drift {
     from {

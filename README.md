@@ -8,6 +8,7 @@ Personal portfolio of Gianna Russo, React Native developer and UI designer.
 - Vite
 - Tailwind CSS 4
 - Motion
+- Cloudflare Workers
 
 ## Scripts
 
@@ -32,9 +33,20 @@ src/
   utils/        hooks and helpers
 ```
 
-## Environment
+## Hosting
 
-Copy `.env.example` to `.env` and set `VITE_FORM_ENDPOINT` to the URL that receives the contact form as a JSON `POST`.
+The site is a Cloudflare Worker with static assets. The Worker serves `dist/` and handles `POST /api/contact`, which sends each message by email through the `EMAIL` binding.
+
+```bash
+npm run preview
+npm run deploy
+```
+
+Settings in Cloudflare:
+
+- Email Routing enabled on `giannarusso.dev`, with the inbox that receives messages added as a verified destination address.
+- `CONTACT_TO` secret with that inbox: `npx wrangler secret put CONTACT_TO`.
+- `CONTACT_FROM` in `wrangler.jsonc`, an address on `giannarusso.dev`.
 
 ## Fonts
 

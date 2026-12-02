@@ -78,4 +78,10 @@ export type ContributionDay = {
   level: number;
 };
 
-export type FormStatus = "idle" | "sending" | "sent" | "error" | "unavailable";
+export type FormStatus = "idle" | "sending" | "sent" | "error";
+
+export type ContactField = "name" | "email" | "message";
+
+export type ContactValues = Record<ContactField, string>;
+
+export type ContactErrors = Partial<Record<ContactField, "required" | "invalid">>;
