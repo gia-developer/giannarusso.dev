@@ -6,7 +6,7 @@ import { LINKS } from "../constants";
 import { useLanguage } from "../i18n/LanguageContext";
 
 export const Hero = () => {
-  const { t } = useLanguage();
+  const { t, locale } = useLanguage();
   const copy = t.hero;
 
   return (
@@ -35,7 +35,7 @@ export const Hero = () => {
         <p className="max-w-[640px] px-2 text-base text-ink-600 lg:text-xl">{copy.tagline}</p>
         <div className="flex w-full flex-col gap-2.5 sm:w-auto sm:flex-row sm:gap-3">
           <LinkButton href="#work">{copy.primaryCta}</LinkButton>
-          <LinkButton href={LINKS.cv} variant="secondary" download>
+          <LinkButton href={LINKS.cv[locale]} variant="secondary" download="Gianna-Russo-CV.pdf">
             {copy.secondaryCta}
           </LinkButton>
         </div>

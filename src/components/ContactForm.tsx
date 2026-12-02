@@ -27,6 +27,8 @@ export const ContactForm = () => {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
+          _subject: `Portfolio · ${copy.topics[topic]}`,
+          _gotcha: data.get("company_website"),
           topic: copy.topics[topic],
           name: data.get("name"),
           email: data.get("email"),
@@ -78,6 +80,7 @@ export const ContactForm = () => {
         {copy.message}
         <textarea name="message" rows={4} required placeholder={copy.messagePlaceholder} className={`resize-none ${FIELD}`} />
       </label>
+      <input type="text" name="company_website" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" />
       <Button type="submit" disabled={status === "sending" || status === "sent"}>
         {status === "sending" ? copy.sending : copy.send}
       </Button>

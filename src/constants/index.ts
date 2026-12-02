@@ -9,7 +9,7 @@ export const LINKS = {
   behance: "https://www.behance.net/gianna-russo",
   behancePeekapay: "https://www.behance.net/gallery/258546321/Peekapay-Mobile-App-Brand-Identity",
   behancePlumi: "https://www.behance.net/gallery/258679067/Plumi-Credit-Card-Checkout-Brand-Identity",
-  cv: "/cv.pdf",
+  cv: { en: "/cv-en.pdf", es: "/cv-es.pdf" },
 };
 
 export const GITHUB_USER = "gia-developer";
