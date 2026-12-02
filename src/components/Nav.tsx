@@ -2,9 +2,10 @@ import { AnimatePresence, motion } from "motion/react";
 import { useState } from "react";
 import { EASE_SOFT, SECTION_IDS } from "../constants";
 import { useLanguage } from "../i18n/LanguageContext";
+import { LanguageSwitch } from "./LanguageSwitch";
 
 export const Nav = () => {
-  const { t, locale, toggleLocale } = useLanguage();
+  const { t } = useLanguage();
   const [open, setOpen] = useState(false);
 
   return (
@@ -27,16 +28,7 @@ export const Nav = () => {
           ))}
         </ul>
         <div className="flex items-center gap-2.5">
-          <button
-            type="button"
-            onClick={toggleLocale}
-            aria-label={t.nav.language}
-            className="rounded-full border border-ink-100 bg-white px-3.5 py-2.5 text-sm font-semibold"
-          >
-            <span className={locale === "en" ? "" : "font-normal text-ink-400"}>EN</span>
-            <span className="font-normal text-ink-400"> / </span>
-            <span className={locale === "es" ? "" : "font-normal text-ink-400"}>ES</span>
-          </button>
+          <LanguageSwitch />
           <button
             type="button"
             aria-label={t.nav.menu}

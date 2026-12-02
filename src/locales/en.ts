@@ -250,5 +250,5 @@ export const en = {
     unavailable: "The form isn't connected yet. Please reach me on LinkedIn or X.",
     findMe: "or find me on",
   },
-  footer: "Designed in Figma · Built with React · 2026",
+  footer: "Designed in Figma · Built with React & TypeScript · 2026",
 };

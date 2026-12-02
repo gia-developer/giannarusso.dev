@@ -250,5 +250,5 @@ export const es: Dictionary = {
     unavailable: "El formulario aún no está conectado. Escríbeme por LinkedIn o X.",
     findMe: "o encuéntrame en",
   },
-  footer: "Diseñado en Figma · Hecho con React · 2026",
+  footer: "Diseñado en Figma · Hecho con React y TypeScript · 2026",
 };

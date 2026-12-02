@@ -107,6 +107,14 @@
   background-size: 40px 40px;
 }
 
+@layer base {
+  button:not(:disabled),
+  [role="switch"],
+  a[href] {
+    cursor: pointer;
+  }
+}
+
 html {
   scroll-behavior: smooth;
 }
