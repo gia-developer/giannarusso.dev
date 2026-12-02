@@ -54,7 +54,7 @@ export const OrderPipeline = () => {
         {PIPELINE_STAGES.map((stage, index) => (
           <li
             key={stage}
-            className={`flex flex-col gap-2 text-[13px] font-semibold transition-colors duration-300 sm:text-sm ${index <= step ? "text-ink-900" : "text-ink-400"}`}
+            className={`flex min-w-0 flex-col gap-2 text-[11px] font-semibold min-[360px]:text-[13px] transition-colors duration-300 sm:text-sm ${index <= step ? "text-ink-900" : "text-ink-400"}`}
           >
             <i className={`h-1.5 rounded-full transition-colors duration-500 ease-soft ${index <= step ? "bg-lavender-600" : "bg-ink-100"}`} />
             {copy.stages[stage].name}

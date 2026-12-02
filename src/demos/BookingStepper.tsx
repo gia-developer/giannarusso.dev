@@ -24,7 +24,7 @@ export const BookingStepper = () => {
           type="button"
           aria-label={copy.less}
           onClick={() => change(-1)}
-          className="size-14 rounded-full bg-ink-50 text-[28px] font-semibold transition-transform duration-150 active:scale-90"
+          className="size-14 flex-none rounded-full bg-ink-50 text-[28px] font-semibold transition-transform duration-150 active:scale-90"
         >
           −
         </button>
@@ -33,7 +33,7 @@ export const BookingStepper = () => {
           initial={{ y: -10, scale: 1.08 }}
           animate={{ y: 0, scale: 1 }}
           transition={{ duration: 0.3, ease: EASE_SOFT }}
-          className="block min-w-[110px] text-center font-display text-[40px] leading-none sm:min-w-[150px] sm:text-[72px]"
+          className="block min-w-[90px] text-center font-display text-[40px] leading-none sm:min-w-[150px] sm:text-[72px]"
         >
           {hours} {copy.unit}
         </motion.output>
@@ -41,7 +41,7 @@ export const BookingStepper = () => {
           type="button"
           aria-label={copy.more}
           onClick={() => change(1)}
-          className="size-14 rounded-full bg-lavender-600 text-[28px] font-semibold text-white transition-transform duration-150 active:scale-90"
+          className="size-14 flex-none rounded-full bg-lavender-600 text-[28px] font-semibold text-white transition-transform duration-150 active:scale-90"
         >
           +
         </button>

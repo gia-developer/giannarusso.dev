@@ -10,7 +10,7 @@ export const About = () => {
 
   return (
     <section id="about" className="pt-18 lg:pt-28">
-      <div className="mx-auto grid max-w-[1288px] gap-10 px-6 lg:grid-cols-[1fr_minmax(0,560px)] lg:gap-16">
+      <div className="mx-auto grid max-w-[1288px] grid-cols-1 gap-10 px-6 lg:grid-cols-[1fr_minmax(0,560px)] lg:gap-16">
         <div>
           <SectionHeader index="01" eyebrow={copy.eyebrow} title={copy.title} accent={copy.accent} />
           <Reveal className="mt-7 flex flex-col gap-5 sm:flex-row sm:gap-6">

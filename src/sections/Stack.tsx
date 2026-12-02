@@ -15,7 +15,7 @@ export const Stack = () => {
     <section id="stack" className="py-18 lg:py-28">
       <div className="mx-auto max-w-[1288px] px-6">
         <SectionHeader index="04" eyebrow={copy.eyebrow} title={copy.title} accent={copy.accent} />
-        <Reveal className="mt-9 grid gap-6 lg:mt-14 lg:grid-cols-2">
+        <Reveal className="mt-9 grid grid-cols-1 gap-6 lg:mt-14 lg:grid-cols-2">
           <article className="rounded-[28px] border border-ink-100 bg-white px-6 py-7 lg:rounded-[32px] lg:p-10">
             <h3 className="mb-5 flex items-center gap-3 font-display text-[28px] leading-tight lg:text-[44px]">
               <span className="font-mono text-xl text-lavender-600">◐</span>

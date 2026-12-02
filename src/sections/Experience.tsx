@@ -27,7 +27,7 @@ export const Experience = () => {
                   <p className="text-sm font-semibold text-lavender-600">{item.company}</p>
                   <p className="max-w-[640px] text-sm text-ink-600">{item.description}</p>
                   {item.steps && (
-                    <ol className="mt-2.5 flex flex-wrap items-center gap-1.5">
+                    <ol className="mt-2.5 flex flex-col items-start gap-1.5 sm:flex-row sm:flex-wrap sm:items-center">
                       {item.steps.map((step, index) => {
                         const isLast = index === item.steps!.length - 1;
                         return (
@@ -35,11 +35,11 @@ export const Experience = () => {
                             <li
                               className={`inline-flex items-center gap-2 rounded-full border py-[5px] pl-2.5 pr-3 text-sm font-semibold transition-transform duration-300 ease-soft group-hover:-translate-y-0.5 ${isLast ? "border-bubblegum-100 bg-bubblegum-100" : "border-ink-100 bg-white"}`}
                             >
-                              <span className="label-mono text-[11px] text-ink-400">{step.date}</span>
+                              <span className="label-mono whitespace-nowrap text-[11px] text-ink-400">{step.date}</span>
                               {step.role}
                             </li>
                             {!isLast && (
-                              <li aria-hidden className="text-ink-400">
+                              <li aria-hidden className="hidden text-ink-400 sm:block">
                                 →
                               </li>
                             )}

@@ -15,7 +15,7 @@ type ProjectInfoProps = {
 };
 
 const ProjectInfo = ({ chips, title, description, children }: ProjectInfoProps) => (
-  <div>
+  <div className="min-w-0">
     <div className="flex flex-wrap gap-2">
       {chips.map((chip) => (
         <Chip key={chip}>{chip}</Chip>
@@ -37,7 +37,7 @@ export const Work = () => {
     <section id="work" className="py-18 lg:py-28">
       <div className="mx-auto max-w-[1288px] px-6">
         <SectionHeader index="02" eyebrow={copy.eyebrow} title={copy.title} accent={copy.accent} lead={copy.lead} />
-        <Reveal className={`mt-9 grid items-center gap-6 bg-lavender-50 lg:mt-14 lg:grid-cols-[1fr_minmax(0,500px)] lg:gap-12 lg:p-12 ${CARD}`}>
+        <Reveal className={`mt-9 grid grid-cols-1 items-center gap-6 bg-lavender-50 lg:mt-14 lg:grid-cols-[1fr_minmax(0,500px)] lg:gap-12 lg:p-12 ${CARD}`}>
           <ProjectInfo chips={copy.hpa.chips} title={copy.hpa.title} description={copy.hpa.description}>
             <dl className="mt-5 flex flex-wrap gap-x-8 gap-y-4">
               {copy.hpa.facts.map((fact) => (
@@ -50,12 +50,12 @@ export const Work = () => {
           </ProjectInfo>
           <OfflineLessons />
         </Reveal>
-        <div className="mt-6 grid gap-6 lg:grid-cols-2">
-          <Reveal className={`flex flex-col gap-6 bg-bubblegum-50 lg:gap-8 lg:p-10 ${CARD}`}>
+        <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
+          <Reveal className={`flex min-w-0 flex-col gap-6 bg-bubblegum-50 lg:gap-8 lg:p-10 ${CARD}`}>
             <ProjectInfo chips={copy.beeping.chips} title={copy.beeping.title} description={copy.beeping.description} />
             <OrderPipeline />
           </Reveal>
-          <Reveal className={`flex flex-col gap-6 bg-cloud-50 lg:gap-8 lg:p-10 ${CARD}`} delay={0.1}>
+          <Reveal className={`flex min-w-0 flex-col gap-6 bg-cloud-50 lg:gap-8 lg:p-10 ${CARD}`} delay={0.1}>
             <ProjectInfo chips={copy.motelnow.chips} title={copy.motelnow.title} description={copy.motelnow.description} />
             <BookingStepper />
           </Reveal>
