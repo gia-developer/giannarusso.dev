@@ -2,6 +2,11 @@ import type { AwardMeta, DesignFrame, JobMeta, LessonSeed, SectionId } from "../
 
 export const MAIN_ID = "main";
 
+export const HERO_MEDIA = {
+  video: "/video/hero.mp4",
+  poster: "/img/hero-poster.jpg",
+};
+
 export const SECTION_IDS: SectionId[] = ["about", "work", "experience", "stack", "ui-design", "contact"];
 
 export const LINKS = {
