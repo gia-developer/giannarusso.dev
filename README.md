@@ -50,6 +50,10 @@ Settings in Cloudflare:
 - Email Sending onboarded for `giannarusso.dev`, so messages are signed with SPF, DKIM and DMARC.
 - Web Analytics enabled for the `giannarusso.dev` hostname with automatic setup. It is cookieless and needs no code.
 
+## Automatic deploy
+
+Every push to `main` runs `.github/workflows/deploy.yml`, which type-checks, builds and deploys with Wrangler. It needs two repository secrets, `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. It can also be run by hand from the Actions tab.
+
 ## Campaign links
 
 Links shared outside the site carry UTM parameters so each channel can be told apart:
