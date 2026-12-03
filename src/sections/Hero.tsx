@@ -12,7 +12,7 @@ export const Hero = () => {
   return (
     <section
       id="top"
-      className="relative overflow-hidden bg-linear-to-b from-cloud-50 via-lavender-100 via-40% to-bubblegum-50 px-4 pb-[230px] pt-[120px] text-center lg:min-h-[940px] lg:pb-[220px] lg:pt-[150px]"
+      className="relative overflow-hidden bg-linear-to-b from-cloud-50 via-lavender-100 via-40% to-bubblegum-50 flex min-h-svh flex-col items-center justify-center px-4 pb-[120px] pt-[110px] text-center lg:pb-[110px] lg:pt-[110px]"
     >
       <HeroBackground />
       <div className="relative z-10 flex flex-col items-center gap-[22px] lg:gap-[26px]">
