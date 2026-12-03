@@ -39,7 +39,7 @@ export const Experience = () => {
                               {step.role}
                             </li>
                             {!isLast && (
-                              <li aria-hidden className="hidden text-ink-400 sm:block">
+                              <li aria-hidden className="hidden text-ink-600 sm:block">
                                 →
                               </li>
                             )}
