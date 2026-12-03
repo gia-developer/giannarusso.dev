@@ -38,7 +38,7 @@ export const Stack = () => {
             <p className="mb-6 text-ink-100">{copy.code.description}</p>
             <div className="flex flex-wrap gap-2">
               {CODE_STACK.map((item) => (
-                <Chip key={item} className={CHIP_HOVER}>
+                <Chip key={item} tone="dark" className={CHIP_HOVER}>
                   {item}
                 </Chip>
               ))}

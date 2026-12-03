@@ -1,13 +1,16 @@
 import type { ReactNode } from "react";
+import { CHIP_TONES } from "../constants/chip";
+import type { ChipTone } from "../types";
 
 type ChipProps = {
   children: ReactNode;
   className?: string;
+  tone?: ChipTone;
 };
 
-export const Chip = ({ children, className = "" }: ChipProps) => (
+export const Chip = ({ children, className = "", tone = "light" }: ChipProps) => (
   <span
-    className={`label-mono inline-flex whitespace-nowrap rounded-full border border-ink-100 bg-white/80 px-3 py-1.5 text-ink-600 ${className}`}
+    className={`label-mono inline-flex whitespace-nowrap rounded-full border px-3 py-1.5 ${CHIP_TONES[tone]} ${className}`}
   >
     {children}
   </span>
