@@ -12,3 +12,6 @@ export const SENDER_NAME = "giannarusso.dev";
 export const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export const JSON_HEADERS = { "Content-Type": "application/json" };
+export const CANONICAL_HOST = "giannarusso.dev";
+export const WWW_HOST = "www.giannarusso.dev";
+export const PERMANENT_REDIRECT = 301;

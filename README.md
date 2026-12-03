@@ -2,6 +2,8 @@
 
 Personal portfolio of Gianna Russo, React Native developer and UI designer.
 
+**Live site:** [giannarusso.dev](https://giannarusso.dev)
+
 ## Stack
 
 - React 19 + TypeScript
