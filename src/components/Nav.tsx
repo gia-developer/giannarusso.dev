@@ -3,6 +3,7 @@ import { useState } from "react";
 import { EASE_SOFT, SECTION_IDS } from "../constants";
 import { useLanguage } from "../i18n/LanguageContext";
 import { LanguageSwitch } from "./LanguageSwitch";
+import { Logo } from "./Logo";
 
 export const Nav = () => {
   const { t } = useLanguage();
@@ -12,7 +13,7 @@ export const Nav = () => {
     <header className="fixed left-1/2 top-4 z-50 w-[min(1240px,calc(100%-32px))] -translate-x-1/2 lg:top-5">
       <nav aria-label={t.nav.primary} className="glass flex items-center justify-between gap-2 rounded-full py-2.5 pl-4 pr-2.5 min-[400px]:gap-4 min-[400px]:pl-6 min-[400px]:pr-3">
         <a href="#top" className="flex min-w-0 items-center gap-2 text-sm font-semibold tracking-[-0.01em] min-[400px]:text-xl">
-          <i className="hidden size-2.5 flex-none rounded-full border-[1.5px] border-ink-900 bg-neon-400 min-[360px]:block" />
+          <Logo className="size-6 flex-none min-[400px]:size-7" />
           giannarusso.dev
         </a>
         <ul className="hidden gap-7 text-sm font-semibold text-ink-600 lg:flex">

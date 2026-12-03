@@ -85,3 +85,5 @@ export type ContactField = "name" | "email" | "message";
 export type ContactValues = Record<ContactField, string>;
 
 export type ContactErrors = Partial<Record<ContactField, "required" | "invalid">>;
+
+export type LogoTheme = "light" | "glass";
