@@ -25,7 +25,7 @@ export const Contact = () => {
     >
       <Landscape />
       <div className="relative z-10 mx-auto flex max-w-[1240px] flex-col items-center gap-7 lg:gap-9">
-        <p className="label-mono text-lavender-600">06 — {copy.eyebrow}</p>
+        <p className="label-mono text-lavender-600">06 - {copy.eyebrow}</p>
         <h2 className="font-display text-[clamp(42px,14vw,52px)] leading-none tracking-[-0.02em] lg:text-[112px] lg:leading-[0.96]">
           <span className="block">{copy.titleLine1}</span>
           <em className="block text-lavender-600">{copy.titleLine2}</em>

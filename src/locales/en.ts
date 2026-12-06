@@ -3,7 +3,7 @@ import type { JobCopy, JobId } from "../types";
 const jobs: Record<JobId, JobCopy> = {
   hpa: {
     role: "React Native & Front-End Developer",
-    company: "HPA Academy · New Zealand, remote",
+    company: "HPA Academy - New Zealand, remote",
     period: "May 2024 - Now",
     description:
       "I build the mobile and web apps for a long-term client. They store data offline, sync in the background and ship with tested releases.",
@@ -11,7 +11,7 @@ const jobs: Record<JobId, JobCopy> = {
   },
   beeping: {
     role: "IT Liaison Manager",
-    company: "Beeping · Valencia, Spain",
+    company: "Beeping - Valencia, Spain",
     period: "Jun 2023 - Sep 2025",
     description:
       "Promoted three times in 2 years and 4 months, from front-end developer to the link between the dev team and the business. The company sponsored my work visa.",
@@ -25,14 +25,14 @@ const jobs: Record<JobId, JobCopy> = {
   },
   buydepa: {
     role: "Front-End Developer (React)",
-    company: "Buydepa · Santiago, Chile",
+    company: "Buydepa - Santiago, Chile",
     period: "Dec 2022 - Apr 2023",
     description: "Front-end development with React.",
     badge: "React",
   },
   motelnow: {
     role: "Web & Mobile App Developer, UX Designer",
-    company: "Motel Now · Chile",
+    company: "Motel Now - Chile",
     period: "Mar 2022 - Dec 2022",
     description:
       "I designed the web interfaces and the iOS and Android apps, then built them with React Native, HTML, CSS and JavaScript.",
@@ -40,21 +40,21 @@ const jobs: Record<JobId, JobCopy> = {
   },
   forma: {
     role: "UX Designer",
-    company: "FORMA · Santiago, Chile",
+    company: "FORMA - Santiago, Chile",
     period: "Sep 2021 - Feb 2022",
     description: "Web interface design, logo design and brand manuals.",
     badge: "Design",
   },
   freelance: {
     role: "Web Developer",
-    company: "Freelance · Argentina",
+    company: "Freelance - Argentina",
     period: "Mar 2020 - Sep 2021",
     description: "Logos and websites, front-end, hybrid mobile apps and PHP and MySQL back-ends.",
     badge: "Freelance",
   },
   utopix: {
     role: "Web Developer",
-    company: "Utopix Networks S.A · Argentina",
+    company: "Utopix Networks S.A - Argentina",
     period: "Apr 2019 - Aug 2019",
     description: "Front-end, responsive layout and back-end with PHP, MySQL and AJAX.",
     badge: "First role",
@@ -76,7 +76,7 @@ export const en = {
   },
   hero: {
     status: "Open to freelance",
-    statusNote: "· exploring fintech",
+    statusNote: ", exploring fintech",
     titleLine1: "I design it.",
     titleLine2: "Then I build it.",
     intro: "I'm Gianna Russo, a",
@@ -97,8 +97,8 @@ export const en = {
         org: "Globant & Mercado Libre scholarship competition",
         tag: "2021",
       },
-      davinci100: { title: "100% merit scholarship · 10/10 average", org: "Escuela Da Vinci", tag: "2018" },
-      davinci50: { title: "50% merit scholarship · 10/10 average", org: "Escuela Da Vinci", tag: "2019" },
+      davinci100: { title: "100% merit scholarship, 10/10 average", org: "Escuela Da Vinci", tag: "2018" },
+      davinci50: { title: "50% merit scholarship, 10/10 average", org: "Escuela Da Vinci", tag: "2019" },
     },
   },
   work: {
@@ -123,9 +123,9 @@ export const en = {
         signedOffline: "Signed in offline",
         signedOnline: "Signed in",
         lessons: {
-          efi: { course: "EFI Tuning", title: "Lesson 4 · Fuel tables" },
-          engine: { course: "Engine Building", title: "Lesson 2 · Bearings" },
-          wiring: { course: "Motorsport Wiring", title: "Lesson 1 · The basics" },
+          efi: { course: "EFI Tuning", title: "Lesson 4: Fuel tables" },
+          engine: { course: "Engine Building", title: "Lesson 2: Bearings" },
+          wiring: { course: "Motorsport Wiring", title: "Lesson 1: The basics" },
         },
         watched: "watched",
         play: "Play",
@@ -151,7 +151,7 @@ export const en = {
       demo: {
         label: "Order pipeline",
         order: "Order #BF-20931",
-        orderNote: "3 items · Valencia warehouse",
+        orderNote: "3 items, Valencia warehouse",
         stages: {
           received: { name: "Received", log: "Order received from the store" },
           picked: { name: "Picked", log: "Picked by the warehouse team" },
@@ -211,11 +211,11 @@ export const en = {
     accent: "daily.",
     lead: "Plumi and Peekapay are two fintech concepts I designed from scratch, along with their Daily UI challenges. Drag the frames around, or click one to open it.",
     frames: {
-      peekapayCover: "Peekapay · Mobile app & brand",
-      peekapaySignup: "Peekapay · Daily UI 001 · Sign up",
-      plumiCheckout: "Plumi · Daily UI 002 · Checkout",
-      plumiIcon: "Plumi · Daily UI 005 · App icon",
-      peekapayPeek: "Peekapay · Peek to pay",
+      peekapayCover: "Peekapay - Mobile app & brand",
+      peekapaySignup: "Peekapay - Daily UI 001 - Sign up",
+      plumiCheckout: "Plumi - Daily UI 002 - Checkout",
+      plumiIcon: "Plumi - Daily UI 005 - App icon",
+      peekapayPeek: "Peekapay - Peek to pay",
     },
     tools: { move: "Move", hand: "Hand", comment: "Comment" },
     hints: {
@@ -223,7 +223,7 @@ export const en = {
       hand: "Hand: drag the canvas to pan",
       comment: "Comment: click anywhere to leave a note",
     },
-    cursors: { you: "You", panning: "You · panning", commenting: "You · commenting", gianna: "Gianna" },
+    cursors: { you: "You", panning: "You (panning)", commenting: "You (commenting)", gianna: "Gianna" },
     bubble: "Move things around, I don't mind.",
     pinPlaceholder: "Type a comment…",
     zoomIn: "Zoom in",
@@ -260,5 +260,5 @@ export const en = {
     retry: "Try again",
     findMe: "or find me on",
   },
-  footer: "Designed in Figma · Built with React & TypeScript · 2026",
+  footer: "Designed in Figma and built with React & TypeScript, 2026",
 };

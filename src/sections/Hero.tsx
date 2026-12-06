@@ -19,7 +19,7 @@ export const Hero = () => {
         <p className="glass inline-flex items-center gap-2 rounded-full py-2 pl-3.5 pr-4 text-sm font-semibold">
           <i className="size-2 animate-pulse-dot rounded-full bg-neon-600" />
           <span>
-            {copy.status} <span className="font-normal text-ink-600">{copy.statusNote}</span>
+            {copy.status}<span className="font-normal text-ink-600">{copy.statusNote}</span>
           </span>
         </p>
         <h1 className="font-display text-[clamp(42px,14vw,52px)] leading-none tracking-[-0.02em] lg:text-[112px] lg:leading-[0.96]">
