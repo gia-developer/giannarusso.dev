@@ -77,8 +77,8 @@ export const en = {
   hero: {
     status: "Open to freelance",
     statusNote: "exploring fintech",
-    titleLine1: "I design it.",
-    titleLine2: "Then I build it.",
+    titleLine1: "I design it",
+    titleLine2: "Then I build it",
     intro: "I'm Gianna Russo, a",
     roles: ["React Native Developer", "Front-End Developer", "UI Designer"],
     tagline: "7 years turning my own Figma designs into production apps with React Native, React and TypeScript.",
@@ -88,7 +88,7 @@ export const en = {
   about: {
     eyebrow: "About",
     title: "The short",
-    accent: "version.",
+    accent: "version",
     bio: "I'm a front-end and React Native developer, and I design what I build. At Beeping I was promoted three times and the company sponsored my work visa. I take freelance work in any industry, and I'm getting into fintech by designing my own concepts.",
     awardsLabel: "Scholarships & awards",
     awards: {
@@ -104,7 +104,7 @@ export const en = {
   work: {
     eyebrow: "Selected work",
     title: "Apps you can",
-    accent: "touch.",
+    accent: "touch",
     lead: "Work experience",
     tryIt: "Try it",
     hpa: {
@@ -184,13 +184,13 @@ export const en = {
   experience: {
     eyebrow: "Experience",
     title: "Where I've",
-    accent: "shipped.",
+    accent: "shipped",
     jobs,
   },
   stack: {
     eyebrow: "Stack",
     title: "Tools I",
-    accent: "trust.",
+    accent: "trust",
     design: { name: "Design", description: "From the first sketch to a design system developers can build from." },
     code: {
       name: "Code",
@@ -208,7 +208,7 @@ export const en = {
   uiDesign: {
     eyebrow: "UI design",
     title: "Pixels,",
-    accent: "daily.",
+    accent: "daily",
     lead: "Plumi and Peekapay are two fintech concepts I designed from scratch, along with their Daily UI challenges. Drag the frames around, or click one to open it.",
     frames: {
       peekapayCover: "Peekapay - Mobile app & brand",
@@ -235,7 +235,7 @@ export const en = {
   contact: {
     eyebrow: "Contact",
     titleLine1: "Let's build something",
-    titleLine2: "people trust.",
+    titleLine2: "people trust",
     slide: "Slide to say hi",
     formTitle: "Hi! What's this about?",
     topics: ["Freelance project", "Full-time role", "Just saying hi"],
