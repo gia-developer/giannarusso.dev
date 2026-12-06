@@ -50,11 +50,11 @@ export const OrderPipeline = () => {
         </div>
         <span className="label-mono rounded-full bg-lavender-100 px-3 py-1 text-navy-800">{copy.stages[current].name}</span>
       </div>
-      <ol className="grid grid-cols-4 gap-1.5">
+      <ol className="grid grid-cols-4 gap-1 min-[360px]:gap-1.5">
         {PIPELINE_STAGES.map((stage, index) => (
           <li
             key={stage}
-            className={`flex min-w-0 flex-col gap-2 text-[11px] font-semibold min-[360px]:text-[13px] transition-colors duration-300 sm:text-sm ${index <= step ? "text-ink-900" : "text-ink-600"}`}
+            className={`flex min-w-0 flex-col gap-2 text-[10px] font-semibold tracking-tighter min-[360px]:text-[11px] min-[360px]:tracking-normal min-[400px]:text-[13px] transition-colors duration-300 sm:text-sm ${index <= step ? "text-ink-900" : "text-ink-600"}`}
           >
             <i className={`h-1.5 rounded-full transition-colors duration-500 ease-soft ${index <= step ? "bg-lavender-600" : "bg-ink-100"}`} />
             {copy.stages[stage].name}

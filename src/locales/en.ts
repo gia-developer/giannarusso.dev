@@ -4,17 +4,17 @@ const jobs: Record<JobId, JobCopy> = {
   hpa: {
     role: "React Native & Front-End Developer",
     company: "HPA Academy · New Zealand, remote",
-    period: "May 2024 — Now",
+    period: "May 2024 - Now",
     description:
-      "Production mobile and web apps for a long-term client: offline-first storage, background sync and tested releases.",
+      "I build the mobile and web apps for a long-term client. They store data offline, sync in the background and ship with tested releases.",
     badge: "Current",
   },
   beeping: {
     role: "IT Liaison Manager",
     company: "Beeping · Valencia, Spain",
-    period: "Jun 2023 — Sep 2025",
+    period: "Jun 2023 - Sep 2025",
     description:
-      "Three promotions in 2 years and 4 months, from front-end to bridging the dev team and the business. Company-sponsored work visa.",
+      "Promoted three times in 2 years and 4 months, from front-end developer to the link between the dev team and the business. The company sponsored my work visa.",
     badge: "Promoted ×3",
     steps: [
       { date: "Jun 2023", role: "Semi-Senior Front-End" },
@@ -26,36 +26,36 @@ const jobs: Record<JobId, JobCopy> = {
   buydepa: {
     role: "Front-End Developer (React)",
     company: "Buydepa · Santiago, Chile",
-    period: "Dec 2022 — Apr 2023",
+    period: "Dec 2022 - Apr 2023",
     description: "Front-end development with React.",
     badge: "React",
   },
   motelnow: {
     role: "Web & Mobile App Developer, UX Designer",
     company: "Motel Now · Chile",
-    period: "Mar 2022 — Dec 2022",
+    period: "Mar 2022 - Dec 2022",
     description:
-      "Designed web interfaces and iOS and Android apps, then built them with React Native, HTML, CSS and JavaScript.",
+      "I designed the web interfaces and the iOS and Android apps, then built them with React Native, HTML, CSS and JavaScript.",
     badge: "Design + code",
   },
   forma: {
     role: "UX Designer",
     company: "FORMA · Santiago, Chile",
-    period: "Sep 2021 — Feb 2022",
+    period: "Sep 2021 - Feb 2022",
     description: "Web interface design, logo design and brand manuals.",
     badge: "Design",
   },
   freelance: {
     role: "Web Developer",
     company: "Freelance · Argentina",
-    period: "Mar 2020 — Sep 2021",
+    period: "Mar 2020 - Sep 2021",
     description: "Logos and websites, front-end, hybrid mobile apps and PHP and MySQL back-ends.",
     badge: "Freelance",
   },
   utopix: {
     role: "Web Developer",
     company: "Utopix Networks S.A · Argentina",
-    period: "Apr 2019 — Aug 2019",
+    period: "Apr 2019 - Aug 2019",
     description: "Front-end, responsive layout and back-end with PHP, MySQL and AJAX.",
     badge: "First role",
   },
@@ -89,7 +89,7 @@ export const en = {
     eyebrow: "About",
     title: "The short",
     accent: "version.",
-    bio: "I'm Gianna, a front-end and React Native developer who also designs. At Beeping I was promoted three times and the company sponsored my work visa. Open to freelance work in any industry, and exploring fintech through concept design.",
+    bio: "I'm a front-end and React Native developer, and I design what I build. At Beeping I was promoted three times and the company sponsored my work visa. I take freelance work in any industry, and I'm getting into fintech by designing my own concepts.",
     awardsLabel: "Scholarships & awards",
     awards: {
       globant: {
@@ -109,9 +109,9 @@ export const en = {
     tryIt: "Try it",
     hpa: {
       chips: ["React Native", "Offline-first", "Silverstripe", "JavaScript"],
-      title: "HPA Academy — apps for an online course platform",
+      title: "HPA Academy: apps for an online course platform",
       description:
-        "Online automotive courses, from EFI tuning to engine building. I build and maintain the React Native app, where students download lessons, watch them offline and sign in without connection, plus the web front-end.",
+        "HPA teaches automotive courses online, from EFI tuning to engine building. I build and maintain the React Native app, where students download lessons, watch them offline and sign in with no connection. I also work on the web front-end.",
       facts: [
         { value: "2024 → now", label: "Remote" },
         { value: "Code", label: "Mobile app and website" },
@@ -145,9 +145,9 @@ export const en = {
     },
     beeping: {
       chips: ["SaaS", "UI design", "Front-end", "Scrum"],
-      title: "Beeping Fulfilment — a SaaS for e-commerce fulfilment",
+      title: "Beeping Fulfilment: a SaaS for e‑commerce fulfilment",
       description:
-        "I designed the UI and built the front-end of a new user system for the platform, live after about six months, while growing from Semi-Senior Front-End to IT Liaison Manager.",
+        "I designed the UI and built the front-end of a new user system for the platform, which went live after about six months. During my time there I moved from Semi-Senior Front-End to IT Liaison Manager.",
       demo: {
         label: "Order pipeline",
         order: "Order #BF-20931",
@@ -166,7 +166,7 @@ export const en = {
     },
     motelnow: {
       chips: ["React Native", "iOS", "Android", "UX"],
-      title: "Motel Now — iOS and Android apps, end to end",
+      title: "Motel Now: iOS and Android apps, end to end",
       description:
         "I designed the web interfaces and the mobile apps, then built the apps in React Native and the web in HTML, CSS and JavaScript.",
       demo: {
@@ -191,7 +191,7 @@ export const en = {
     eyebrow: "Stack",
     title: "Tools I",
     accent: "trust.",
-    design: { name: "Design", description: "From first sketch to a system developers can ship." },
+    design: { name: "Design", description: "From the first sketch to a design system developers can build from." },
     code: {
       name: "Code",
       description: "Mobile apps in React Native and web front-ends that ship to production.",
@@ -209,7 +209,7 @@ export const en = {
     eyebrow: "UI design",
     title: "Pixels,",
     accent: "daily.",
-    lead: "Plumi and Peekapay, two fintech concepts I designed from scratch, with their Daily UI challenges. Drag the frames around, click one to open it.",
+    lead: "Plumi and Peekapay are two fintech concepts I designed from scratch, along with their Daily UI challenges. Drag the frames around, or click one to open it.",
     frames: {
       peekapayCover: "Peekapay · Mobile app & brand",
       peekapaySignup: "Peekapay · Daily UI 001 · Sign up",
@@ -253,7 +253,7 @@ export const en = {
       message: { required: "Write a few words about what you need.", invalid: "Write a few words about what you need." },
     },
     sentTitle: "Message sent!",
-    sentBody: (name: string) => `Thanks, ${name}. It's already in my inbox and I'll get back to you soon.`,
+    sentBody: (name: string) => `Thanks, ${name}. I got your message and I'll reply soon.`,
     sendAnother: "Send another message",
     errorTitle: "Your message didn't go through.",
     errorBody: "Please try again, or reach me on LinkedIn.",

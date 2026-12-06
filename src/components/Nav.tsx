@@ -11,9 +11,9 @@ export const Nav = () => {
 
   return (
     <header className="fixed left-1/2 top-4 z-50 w-[min(1240px,calc(100%-32px))] -translate-x-1/2 lg:top-5">
-      <nav aria-label={t.nav.primary} className="glass flex items-center justify-between gap-2 rounded-full py-2.5 pl-4 pr-2.5 min-[400px]:gap-4 min-[400px]:pl-6 min-[400px]:pr-3">
-        <a href="#top" className="flex min-w-0 items-center gap-2 text-sm font-semibold tracking-[-0.01em] min-[400px]:text-xl">
-          <Logo className="size-6 flex-none min-[400px]:size-7" />
+      <nav aria-label={t.nav.primary} className="glass flex items-center justify-between gap-1.5 rounded-full py-2.5 pl-3 pr-2.5 min-[360px]:gap-2 min-[360px]:pl-4 min-[400px]:gap-4 min-[400px]:pl-6 min-[400px]:pr-3">
+        <a href="#top" className="flex min-w-0 items-center gap-1.5 text-xs font-semibold tracking-[-0.04em] min-[360px]:gap-2 min-[360px]:text-sm min-[360px]:tracking-[-0.01em] min-[400px]:text-xl">
+          <Logo className="size-5 flex-none min-[360px]:size-6 min-[400px]:size-7" />
           giannarusso.dev
         </a>
         <ul className="hidden gap-7 text-sm font-semibold text-ink-600 lg:flex">
@@ -28,7 +28,7 @@ export const Nav = () => {
             </li>
           ))}
         </ul>
-        <div className="flex items-center gap-2.5">
+        <div className="flex items-center gap-1.5 min-[360px]:gap-2.5">
           <LanguageSwitch />
           <button
             type="button"
