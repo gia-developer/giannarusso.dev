@@ -4,7 +4,7 @@ const jobs: Record<JobId, JobCopy> = {
   hpa: {
     role: "Desarrolladora React Native y Front-End",
     company: "HPA Academy · Nueva Zelanda, remoto",
-    period: "May 2024 a hoy",
+    period: "May 2024 - Actualidad",
     description:
       "Desarrollo las apps móviles y web de un cliente de largo plazo. Guardan datos sin conexión, sincronizan en segundo plano y cada versión sale testeada.",
     badge: "Actual",
@@ -12,7 +12,7 @@ const jobs: Record<JobId, JobCopy> = {
   beeping: {
     role: "IT Liaison Manager",
     company: "Beeping · Valencia, España",
-    period: "Jun 2023 a Sep 2025",
+    period: "Jun 2023 - Sep 2025",
     description:
       "Tres ascensos en 2 años y 4 meses: empecé en front-end y terminé como nexo entre el equipo de desarrollo y el negocio. La empresa patrocinó mi visado de trabajo.",
     badge: "3 ascensos",
@@ -26,14 +26,14 @@ const jobs: Record<JobId, JobCopy> = {
   buydepa: {
     role: "Desarrolladora Front-End (React)",
     company: "Buydepa · Santiago, Chile",
-    period: "Dic 2022 a Abr 2023",
+    period: "Dic 2022 - Abr 2023",
     description: "Desarrollo front-end con React.",
     badge: "React",
   },
   motelnow: {
     role: "Desarrolladora web y mobile, diseñadora UX",
     company: "Motel Now · Chile",
-    period: "Mar 2022 a Dic 2022",
+    period: "Mar 2022 - Dic 2022",
     description:
       "Diseñé las interfaces web y las apps de iOS y Android, y después las programé con React Native, HTML, CSS y JavaScript.",
     badge: "Diseño + código",
@@ -41,21 +41,21 @@ const jobs: Record<JobId, JobCopy> = {
   forma: {
     role: "Diseñadora UX",
     company: "FORMA · Santiago, Chile",
-    period: "Sep 2021 a Feb 2022",
+    period: "Sep 2021 - Feb 2022",
     description: "Diseño de interfaces web, logotipos y manuales de marca.",
     badge: "Diseño",
   },
   freelance: {
     role: "Desarrolladora web",
     company: "Freelance · Argentina",
-    period: "Mar 2020 a Sep 2021",
+    period: "Mar 2020 - Sep 2021",
     description: "Logos y sitios web, front-end, apps móviles híbridas y back-ends con PHP y MySQL.",
     badge: "Freelance",
   },
   utopix: {
     role: "Desarrolladora web",
     company: "Utopix Networks S.A · Argentina",
-    period: "Abr 2019 a Ago 2019",
+    period: "Abr 2019 - Ago 2019",
     description: "Front-end, maquetación responsive y back-end con PHP, MySQL y AJAX.",
     badge: "Primer empleo",
   },
@@ -81,7 +81,7 @@ export const es: Dictionary = {
     titleLine2: "Luego lo programo.",
     intro: "Soy Gianna Russo,",
     roles: ["Desarrolladora React Native", "Desarrolladora Front-End", "Diseñadora UI"],
-    tagline: "Hace 7 años que diseño en Figma y llevo esos diseños a producción con React Native, React y TypeScript.",
+    tagline: "7 años diseñando en Figma y llevando esos diseños a producción con React Native, React y TypeScript.",
     primaryCta: "Ver mi trabajo",
     secondaryCta: "Descargar CV",
   },
@@ -89,7 +89,7 @@ export const es: Dictionary = {
     eyebrow: "Sobre mí",
     title: "La versión",
     accent: "corta.",
-    bio: "Soy desarrolladora front-end y React Native, y diseño lo que programo. En Beeping me ascendieron tres veces y la empresa patrocinó mi visado de trabajo. Tomo proyectos freelance de cualquier sector y me estoy metiendo en fintech diseñando mis propios conceptos.",
+    bio: "Soy desarrolladora front-end y React Native, y diseño lo que programo. En Beeping me ascendieron tres veces y la empresa patrocinó mi visado de trabajo. Tomo proyectos freelance de cualquier sector y estoy explorando el sector fintech, diseñando mis propios conceptos.",
     awardsLabel: "Becas y reconocimientos",
     awards: {
       globant: {
@@ -253,7 +253,7 @@ export const es: Dictionary = {
       message: { required: "Escribe unas palabras sobre lo que necesitas.", invalid: "Escribe unas palabras sobre lo que necesitas." },
     },
     sentTitle: "¡Mensaje enviado!",
-    sentBody: (name: string) => `Gracias, ${name}. Ya me llegó tu mensaje y te respondo pronto.`,
+    sentBody: (name: string) => `Gracias, ${name}. Ya me llegó tu mensaje y te responderé pronto.`,
     sendAnother: "Enviar otro mensaje",
     errorTitle: "No se pudo enviar tu mensaje.",
     errorBody: "Inténtalo de nuevo o escríbeme por LinkedIn.",

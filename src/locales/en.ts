@@ -4,7 +4,7 @@ const jobs: Record<JobId, JobCopy> = {
   hpa: {
     role: "React Native & Front-End Developer",
     company: "HPA Academy · New Zealand, remote",
-    period: "May 2024 to now",
+    period: "May 2024 - Now",
     description:
       "I build the mobile and web apps for a long-term client. They store data offline, sync in the background and ship with tested releases.",
     badge: "Current",
@@ -12,7 +12,7 @@ const jobs: Record<JobId, JobCopy> = {
   beeping: {
     role: "IT Liaison Manager",
     company: "Beeping · Valencia, Spain",
-    period: "Jun 2023 to Sep 2025",
+    period: "Jun 2023 - Sep 2025",
     description:
       "Promoted three times in 2 years and 4 months, from front-end developer to the link between the dev team and the business. The company sponsored my work visa.",
     badge: "Promoted ×3",
@@ -26,14 +26,14 @@ const jobs: Record<JobId, JobCopy> = {
   buydepa: {
     role: "Front-End Developer (React)",
     company: "Buydepa · Santiago, Chile",
-    period: "Dec 2022 to Apr 2023",
+    period: "Dec 2022 - Apr 2023",
     description: "Front-end development with React.",
     badge: "React",
   },
   motelnow: {
     role: "Web & Mobile App Developer, UX Designer",
     company: "Motel Now · Chile",
-    period: "Mar 2022 to Dec 2022",
+    period: "Mar 2022 - Dec 2022",
     description:
       "I designed the web interfaces and the iOS and Android apps, then built them with React Native, HTML, CSS and JavaScript.",
     badge: "Design + code",
@@ -41,21 +41,21 @@ const jobs: Record<JobId, JobCopy> = {
   forma: {
     role: "UX Designer",
     company: "FORMA · Santiago, Chile",
-    period: "Sep 2021 to Feb 2022",
+    period: "Sep 2021 - Feb 2022",
     description: "Web interface design, logo design and brand manuals.",
     badge: "Design",
   },
   freelance: {
     role: "Web Developer",
     company: "Freelance · Argentina",
-    period: "Mar 2020 to Sep 2021",
+    period: "Mar 2020 - Sep 2021",
     description: "Logos and websites, front-end, hybrid mobile apps and PHP and MySQL back-ends.",
     badge: "Freelance",
   },
   utopix: {
     role: "Web Developer",
     company: "Utopix Networks S.A · Argentina",
-    period: "Apr 2019 to Aug 2019",
+    period: "Apr 2019 - Aug 2019",
     description: "Front-end, responsive layout and back-end with PHP, MySQL and AJAX.",
     badge: "First role",
   },
