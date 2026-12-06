@@ -95,7 +95,7 @@ export const OfflineLessons = () => {
               <div>
                 <b className="block text-sm font-semibold">{lessonCopy.course}</b>
                 <small className="block text-xs text-ink-600">
-                  {lessonCopy.title} · {lesson.watched}% {copy.watched}
+                  {lessonCopy.title}, {lesson.watched}% {copy.watched}
                 </small>
                 <div className="mt-1.5 h-1 overflow-hidden rounded-full bg-ink-100">
                   <i

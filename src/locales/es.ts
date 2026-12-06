@@ -3,7 +3,7 @@ import type { Dictionary, JobCopy, JobId } from "../types";
 const jobs: Record<JobId, JobCopy> = {
   hpa: {
     role: "Desarrolladora React Native y Front-End",
-    company: "HPA Academy · Nueva Zelanda, remoto",
+    company: "HPA Academy - Nueva Zelanda, remoto",
     period: "May 2024 - Actualidad",
     description:
       "Desarrollo las apps móviles y web de un cliente de largo plazo. Guardan datos sin conexión, sincronizan en segundo plano y cada versión sale testeada.",
@@ -11,7 +11,7 @@ const jobs: Record<JobId, JobCopy> = {
   },
   beeping: {
     role: "IT Liaison Manager",
-    company: "Beeping · Valencia, España",
+    company: "Beeping - Valencia, España",
     period: "Jun 2023 - Sep 2025",
     description:
       "Tres ascensos en 2 años y 4 meses: empecé en front-end y terminé como nexo entre el equipo de desarrollo y el negocio. La empresa patrocinó mi visado de trabajo.",
@@ -25,14 +25,14 @@ const jobs: Record<JobId, JobCopy> = {
   },
   buydepa: {
     role: "Desarrolladora Front-End (React)",
-    company: "Buydepa · Santiago, Chile",
+    company: "Buydepa - Santiago, Chile",
     period: "Dic 2022 - Abr 2023",
     description: "Desarrollo front-end con React.",
     badge: "React",
   },
   motelnow: {
     role: "Desarrolladora web y mobile, diseñadora UX",
-    company: "Motel Now · Chile",
+    company: "Motel Now - Chile",
     period: "Mar 2022 - Dic 2022",
     description:
       "Diseñé las interfaces web y las apps de iOS y Android, y después las programé con React Native, HTML, CSS y JavaScript.",
@@ -40,21 +40,21 @@ const jobs: Record<JobId, JobCopy> = {
   },
   forma: {
     role: "Diseñadora UX",
-    company: "FORMA · Santiago, Chile",
+    company: "FORMA - Santiago, Chile",
     period: "Sep 2021 - Feb 2022",
     description: "Diseño de interfaces web, logotipos y manuales de marca.",
     badge: "Diseño",
   },
   freelance: {
     role: "Desarrolladora web",
-    company: "Freelance · Argentina",
+    company: "Freelance - Argentina",
     period: "Mar 2020 - Sep 2021",
     description: "Logos y sitios web, front-end, apps móviles híbridas y back-ends con PHP y MySQL.",
     badge: "Freelance",
   },
   utopix: {
     role: "Desarrolladora web",
-    company: "Utopix Networks S.A · Argentina",
+    company: "Utopix Networks S.A - Argentina",
     period: "Abr 2019 - Ago 2019",
     description: "Front-end, maquetación responsive y back-end con PHP, MySQL y AJAX.",
     badge: "Primer empleo",
@@ -76,7 +76,7 @@ export const es: Dictionary = {
   },
   hero: {
     status: "Disponible para freelance",
-    statusNote: "· explorando fintech",
+    statusNote: "explorando fintech",
     titleLine1: "Lo diseño.",
     titleLine2: "Luego lo programo.",
     intro: "Soy Gianna Russo,",
@@ -97,8 +97,8 @@ export const es: Dictionary = {
         org: "Concurso de becas de Globant y Mercado Libre",
         tag: "2021",
       },
-      davinci100: { title: "Beca al mérito del 100% · promedio 10/10", org: "Escuela Da Vinci", tag: "2018" },
-      davinci50: { title: "Beca al mérito del 50% · promedio 10/10", org: "Escuela Da Vinci", tag: "2019" },
+      davinci100: { title: "Beca al mérito del 100%, promedio 10/10", org: "Escuela Da Vinci", tag: "2018" },
+      davinci50: { title: "Beca al mérito del 50%, promedio 10/10", org: "Escuela Da Vinci", tag: "2019" },
     },
   },
   work: {
@@ -123,9 +123,9 @@ export const es: Dictionary = {
         signedOffline: "Sesión iniciada sin conexión",
         signedOnline: "Sesión iniciada",
         lessons: {
-          efi: { course: "EFI Tuning", title: "Lección 4 · Mapas de combustible" },
-          engine: { course: "Engine Building", title: "Lección 2 · Cojinetes" },
-          wiring: { course: "Motorsport Wiring", title: "Lección 1 · Lo básico" },
+          efi: { course: "EFI Tuning", title: "Lección 4: Mapas de combustible" },
+          engine: { course: "Engine Building", title: "Lección 2: Cojinetes" },
+          wiring: { course: "Motorsport Wiring", title: "Lección 1: Lo básico" },
         },
         watched: "visto",
         play: "Reproducir",
@@ -151,7 +151,7 @@ export const es: Dictionary = {
       demo: {
         label: "Flujo de un pedido",
         order: "Pedido #BF-20931",
-        orderNote: "3 artículos · Almacén de Valencia",
+        orderNote: "3 artículos, almacén de Valencia",
         stages: {
           received: { name: "Recibido", log: "Pedido recibido desde la tienda" },
           picked: { name: "Preparado", log: "Preparado por el equipo de almacén" },
@@ -211,11 +211,11 @@ export const es: Dictionary = {
     accent: "a diario.",
     lead: "Plumi y Peekapay son dos conceptos fintech que diseñé desde cero, junto con sus retos de Daily UI. Arrastra los frames o haz clic en uno para abrirlo.",
     frames: {
-      peekapayCover: "Peekapay · App móvil y marca",
-      peekapaySignup: "Peekapay · Daily UI 001 · Registro",
-      plumiCheckout: "Plumi · Daily UI 002 · Checkout",
-      plumiIcon: "Plumi · Daily UI 005 · Icono de app",
-      peekapayPeek: "Peekapay · Peek to pay",
+      peekapayCover: "Peekapay - App móvil y marca",
+      peekapaySignup: "Peekapay - Daily UI 001 - Registro",
+      plumiCheckout: "Plumi - Daily UI 002 - Checkout",
+      plumiIcon: "Plumi - Daily UI 005 - Icono de app",
+      peekapayPeek: "Peekapay - Peek to pay",
     },
     tools: { move: "Mover", hand: "Mano", comment: "Comentar" },
     hints: {
@@ -223,7 +223,7 @@ export const es: Dictionary = {
       hand: "Mano: arrastra el lienzo para moverte",
       comment: "Comentar: haz clic donde quieras para dejar una nota",
     },
-    cursors: { you: "Tú", panning: "Tú · moviendo", commenting: "Tú · comentando", gianna: "Gianna" },
+    cursors: { you: "Tú", panning: "Tú (moviendo)", commenting: "Tú (comentando)", gianna: "Gianna" },
     bubble: "Mueve lo que quieras, sin miedo.",
     pinPlaceholder: "Escribe un comentario…",
     zoomIn: "Acercar",
@@ -260,5 +260,5 @@ export const es: Dictionary = {
     retry: "Reintentar",
     findMe: "o búscame en",
   },
-  footer: "Diseñado en Figma · Hecho con React y TypeScript · 2026",
+  footer: "Diseñado en Figma y hecho con React y TypeScript, 2026",
 };

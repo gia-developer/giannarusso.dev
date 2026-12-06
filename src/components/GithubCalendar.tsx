@@ -33,7 +33,7 @@ export const GithubCalendar = () => {
   return (
     <Reveal className="mt-6 rounded-[28px] border border-ink-100 bg-white px-5 py-6 lg:p-8">
       <p className="label-mono mb-1.5 text-lavender-600">
-        {copy.eyebrow} · @{GITHUB_USER}
+        {copy.eyebrow}: @{GITHUB_USER}
       </p>
       <h3 className="text-[28px] font-semibold leading-tight tracking-[-0.015em]">{copy.title}</h3>
       <p className="text-sm text-ink-600">
