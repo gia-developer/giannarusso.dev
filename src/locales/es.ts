@@ -77,8 +77,8 @@ export const es: Dictionary = {
   hero: {
     status: "Disponible para freelance",
     statusNote: "explorando fintech",
-    titleLine1: "Lo diseño.",
-    titleLine2: "Luego lo programo.",
+    titleLine1: "Lo diseño",
+    titleLine2: "Luego lo programo",
     intro: "Soy Gianna Russo,",
     roles: ["Desarrolladora React Native", "Desarrolladora Front-End", "Diseñadora UI"],
     tagline: "7 años diseñando en Figma y llevando esos diseños a producción con React Native, React y TypeScript.",
@@ -88,7 +88,7 @@ export const es: Dictionary = {
   about: {
     eyebrow: "Sobre mí",
     title: "La versión",
-    accent: "corta.",
+    accent: "corta",
     bio: "Soy desarrolladora front-end y React Native, y diseño lo que programo. En Beeping me ascendieron tres veces y la empresa patrocinó mi visado de trabajo. Tomo proyectos freelance de cualquier sector y estoy explorando el sector fintech, diseñando mis propios conceptos.",
     awardsLabel: "Becas y reconocimientos",
     awards: {
@@ -104,7 +104,7 @@ export const es: Dictionary = {
   work: {
     eyebrow: "Proyectos destacados",
     title: "Apps que puedes",
-    accent: "tocar.",
+    accent: "tocar",
     lead: "Experiencia laboral",
     tryIt: "Pruébalo",
     hpa: {
@@ -184,13 +184,13 @@ export const es: Dictionary = {
   experience: {
     eyebrow: "Experiencia",
     title: "Dónde he",
-    accent: "trabajado.",
+    accent: "trabajado",
     jobs,
   },
   stack: {
     eyebrow: "Stack",
     title: "Mis herramientas de",
-    accent: "confianza.",
+    accent: "confianza",
     design: { name: "Diseño", description: "Del primer boceto a un sistema de diseño listo para programar." },
     code: {
       name: "Código",
@@ -208,7 +208,7 @@ export const es: Dictionary = {
   uiDesign: {
     eyebrow: "Diseño UI",
     title: "Píxeles,",
-    accent: "a diario.",
+    accent: "a diario",
     lead: "Plumi y Peekapay son dos conceptos fintech que diseñé desde cero, junto con sus retos de Daily UI. Arrastra los frames o haz clic en uno para abrirlo.",
     frames: {
       peekapayCover: "Peekapay - App móvil y marca",
@@ -235,7 +235,7 @@ export const es: Dictionary = {
   contact: {
     eyebrow: "Contacto",
     titleLine1: "Hagamos algo",
-    titleLine2: "que inspire confianza.",
+    titleLine2: "que inspire confianza",
     slide: "Desliza para saludar",
     formTitle: "¡Hola! ¿Qué tienes en mente?",
     topics: ["Proyecto freelance", "Trabajo full-time", "Solo saludar"],
