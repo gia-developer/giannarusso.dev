@@ -76,7 +76,7 @@ export const en = {
   },
   hero: {
     status: "Open to freelance",
-    statusNote: ", exploring fintech",
+    statusNote: "exploring fintech",
     titleLine1: "I design it.",
     titleLine2: "Then I build it.",
     intro: "I'm Gianna Russo, a",

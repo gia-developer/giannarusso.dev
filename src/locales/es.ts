@@ -76,7 +76,7 @@ export const es: Dictionary = {
   },
   hero: {
     status: "Disponible para freelance",
-    statusNote: ", explorando fintech",
+    statusNote: "explorando fintech",
     titleLine1: "Lo diseño.",
     titleLine2: "Luego lo programo.",
     intro: "Soy Gianna Russo,",
