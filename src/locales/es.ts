@@ -211,10 +211,10 @@ export const es: Dictionary = {
     accent: "a diario",
     lead: "Plumi y Peekapay son dos conceptos fintech que diseñé desde cero, junto con sus retos de Daily UI. Arrastra los frames o haz clic en uno para abrirlo.",
     frames: {
+      mandraCover: "Mandra UI - UI kit fintech",
       peekapayCover: "Peekapay - App móvil y marca",
       peekapaySignup: "Peekapay - Daily UI 001 - Registro",
       plumiCheckout: "Plumi - Daily UI 002 - Checkout",
-      plumiIcon: "Plumi - Daily UI 005 - Icono de app",
       peekapayPeek: "Peekapay - Peek to pay",
     },
     tools: { move: "Mover", hand: "Mano", comment: "Comentar" },
