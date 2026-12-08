@@ -50,7 +50,7 @@ export type FramePlacement = {
 };
 
 export type DesignFrame = {
-  id: "peekapayCover" | "peekapaySignup" | "plumiCheckout" | "plumiIcon" | "peekapayPeek";
+  id: "mandraCover" | "peekapayCover" | "peekapaySignup" | "plumiCheckout" | "peekapayPeek";
   image: string;
   link: string | null;
   width: number;

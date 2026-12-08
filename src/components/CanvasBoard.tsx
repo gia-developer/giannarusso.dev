@@ -141,7 +141,7 @@ export const CanvasBoard = ({ desktop, onOpen }: CanvasBoardProps) => {
               aria-label={copy.frames[frame.id]}
               onPointerDown={(event) => handleFrameDown(event, frame)}
               onKeyDown={(event) => handleFrameKey(event, frame)}
-              className={`group/frame absolute select-none touch-none ${isDragging ? "" : "transition-transform duration-300 ease-soft"}`}
+              className={`group/frame absolute w-max select-none touch-none ${isDragging ? "" : "transition-transform duration-300 ease-soft"}`}
               style={{
                 left: placement.x,
                 top: placement.y,
@@ -158,7 +158,7 @@ export const CanvasBoard = ({ desktop, onOpen }: CanvasBoardProps) => {
                 draggable={false}
                 width={frame.width * frameScale}
                 height={frame.height * frameScale}
-                className={`block rounded-[20px] object-cover outline-2 outline-transparent transition-shadow duration-300 group-hover/frame:outline-periwinkle-400 ${isDragging ? "shadow-float" : "shadow-soft"}`}
+                className={`block max-w-none rounded-[20px] object-cover outline-2 outline-transparent transition-shadow duration-300 group-hover/frame:outline-periwinkle-400 ${isDragging ? "shadow-float" : "shadow-soft"}`}
                 style={{ width: frame.width * frameScale, height: frame.height * frameScale }}
               />
             </div>

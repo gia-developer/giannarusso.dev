@@ -16,6 +16,7 @@ export const LINKS = {
   behance: "https://www.behance.net/gianna-russo",
   behancePeekapay: "https://www.behance.net/gallery/258546321/Peekapay-Mobile-App-Brand-Identity",
   behancePlumi: "https://www.behance.net/gallery/258679067/Plumi-Credit-Card-Checkout-Brand-Identity",
+  behanceMandra: "https://www.behance.net/gallery/259349817/Mandra-UI-Fintech-UI-kit-for-AI-agent-payments",
   cv: { en: "/cv-en.pdf", es: "/cv-es.pdf" },
 };
 
@@ -90,13 +91,13 @@ export const MOBILE_FRAME_SCALE = 0.6;
 
 export const DESIGN_FRAMES: DesignFrame[] = [
   {
-    id: "peekapayCover",
-    image: "/img/peekapay-cover.jpg",
-    link: LINKS.behancePeekapay,
-    width: 300,
-    height: 235,
-    desktop: { x: 60, y: 100, rotation: -3 },
-    mobile: { x: 14, y: 70, rotation: -3 },
+    id: "mandraCover",
+    image: "/img/mandra-cover.jpg",
+    link: LINKS.behanceMandra,
+    width: 380,
+    height: 297,
+    desktop: { x: 56, y: 72, rotation: -2 },
+    mobile: { x: 8, y: 56, rotation: -2 },
   },
   {
     id: "peekapaySignup",
@@ -104,8 +105,8 @@ export const DESIGN_FRAMES: DesignFrame[] = [
     link: null,
     width: 170,
     height: 368,
-    desktop: { x: 420, y: 70, rotation: 0 },
-    mobile: { x: 226, y: 60, rotation: 0 },
+    desktop: { x: 486, y: 64, rotation: 0 },
+    mobile: { x: 238, y: 60, rotation: 0 },
   },
   {
     id: "plumiCheckout",
@@ -113,17 +114,17 @@ export const DESIGN_FRAMES: DesignFrame[] = [
     link: LINKS.behancePlumi,
     width: 300,
     height: 208,
-    desktop: { x: 650, y: 110, rotation: 3 },
-    mobile: { x: 18, y: 262, rotation: 3 },
+    desktop: { x: 700, y: 110, rotation: 3 },
+    mobile: { x: 6, y: 272, rotation: 3 },
   },
   {
-    id: "plumiIcon",
-    image: "/img/plumi-icon.jpg",
-    link: null,
-    width: 240,
-    height: 180,
-    desktop: { x: 930, y: 70, rotation: -4 },
-    mobile: { x: 186, y: 330, rotation: -4 },
+    id: "peekapayCover",
+    image: "/img/peekapay-cover.jpg",
+    link: LINKS.behancePeekapay,
+    width: 260,
+    height: 203,
+    desktop: { x: 960, y: 64, rotation: -4 },
+    mobile: { x: 186, y: 304, rotation: -4 },
   },
   {
     id: "peekapayPeek",
@@ -132,6 +133,6 @@ export const DESIGN_FRAMES: DesignFrame[] = [
     width: 320,
     height: 180,
     desktop: { x: 860, y: 360, rotation: 5 },
-    mobile: { x: 70, y: 432, rotation: 5 },
+    mobile: { x: 70, y: 436, rotation: 5 },
   },
 ];
