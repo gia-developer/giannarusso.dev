@@ -6,7 +6,7 @@ const jobs: Record<JobId, JobCopy> = {
     company: "HPA Academy - Nueva Zelanda, remoto",
     period: "May 2024 - Actualidad",
     description:
-      "Desarrollo las apps móviles y web de un cliente de largo plazo. Guardan datos sin conexión, sincronizan en segundo plano y cada versión sale testeada.",
+      "Desarrollo y mantengo las apps móviles y web de una plataforma de cursos online, y las hice más rápidas en todos los dispositivos, sin conexión y al descargar lecciones.",
     badge: "Actual",
   },
   beeping: {
@@ -14,7 +14,7 @@ const jobs: Record<JobId, JobCopy> = {
     company: "Beeping - Valencia, España",
     period: "Jun 2023 - Sep 2025",
     description:
-      "Tres ascensos en 2 años y 4 meses: empecé en front-end y terminé como nexo entre el equipo de desarrollo y el negocio. La empresa patrocinó mi visado de trabajo.",
+      "Tres ascensos en 2 años y 4 meses: empecé en front-end y terminé como nexo entre el equipo de desarrollo y el negocio. Como Scrum Master lideré un equipo de 8 personas.",
     badge: "3 ascensos",
     steps: [
       { date: "Jun 2023", role: "Front-End Semi Senior" },
@@ -27,7 +27,7 @@ const jobs: Record<JobId, JobCopy> = {
     role: "Desarrolladora Front-End (React)",
     company: "Buydepa - Santiago, Chile",
     period: "Dic 2022 - Abr 2023",
-    description: "Desarrollo front-end con React.",
+    description: "Desarrollé una plataforma de búsqueda de propiedades en React a partir de diseños en Figma, con maquetación en Tailwind conectada a APIs REST.",
     badge: "React",
   },
   motelnow: {
@@ -35,14 +35,14 @@ const jobs: Record<JobId, JobCopy> = {
     company: "Motel Now - Chile",
     period: "Mar 2022 - Dic 2022",
     description:
-      "Diseñé las interfaces web y las apps de iOS y Android, y después las programé con React Native, HTML, CSS y JavaScript.",
+      "Diseño y código para el mismo producto: el UX/UI en Figma, y después la web y la app en React Native.",
     badge: "Diseño + código",
   },
   forma: {
     role: "Diseñadora UX",
     company: "FORMA - Santiago, Chile",
     period: "Sep 2021 - Feb 2022",
-    description: "Diseño de interfaces web, logotipos y manuales de marca.",
+    description: "Wireframes, UX/UI y prototipos, sitios en WordPress para más de 5 clientes, logotipos y manuales de marca.",
     badge: "Diseño",
   },
   freelance: {
@@ -89,7 +89,7 @@ export const es: Dictionary = {
     eyebrow: "Sobre mí",
     title: "La versión",
     accent: "corta",
-    bio: "Soy desarrolladora front-end y React Native, y diseño lo que programo. En Beeping me ascendieron tres veces y la empresa patrocinó mi visado de trabajo. Tomo proyectos freelance de cualquier sector y estoy explorando el sector fintech, diseñando mis propios conceptos.",
+    bio: "Soy desarrolladora front-end y React Native, y diseño lo que programo. En Beeping me ascendieron tres veces y la empresa patrocinó mi visado de trabajo. Tomo proyectos freelance de cualquier sector y estoy explorando el sector fintech, diseñando mis propios conceptos y Mandra UI, un UI kit fintech gratuito.",
     awardsLabel: "Becas y reconocimientos",
     awards: {
       globant: {
@@ -111,10 +111,10 @@ export const es: Dictionary = {
       chips: ["React Native", "Offline-first", "Silverstripe", "JavaScript"],
       title: "HPA Academy: apps para una plataforma de cursos online",
       description:
-        "HPA ofrece cursos online para el mundo del motor, desde inyección electrónica hasta armado de motores. Desarrollo y mantengo la app en React Native, donde los alumnos descargan las lecciones, las ven sin conexión e inician sesión sin internet. También trabajo en el front-end de la web.",
+        "HPA ofrece cursos online para el mundo del motor, desde inyección electrónica hasta armado de motores. Desarrollo y mantengo la app en React Native, que usan más de 1.000 alumnos para descargar las lecciones, verlas sin conexión e iniciar sesión sin internet. También trabajo en el front-end de la web.",
       facts: [
         { value: "2024 → hoy", label: "Remoto" },
-        { value: "Código", label: "App móvil y sitio web" },
+        { value: "1.000+", label: "Alumnos en la app" },
         { value: "Offline-first", label: "Descargas, progreso, inicio de sesión" },
       ],
       demo: {
@@ -147,7 +147,7 @@ export const es: Dictionary = {
       chips: ["SaaS", "Diseño UI", "Front-end", "Scrum"],
       title: "Beeping Fulfilment: un SaaS de logística para e‑commerce",
       description:
-        "Diseñé la interfaz y programé el front-end de un nuevo sistema de usuarios para la plataforma, que salió a producción en unos seis meses. En mi tiempo en la empresa pasé de Front-End Semi Senior a IT Liaison Manager.",
+        "Diseñé un nuevo sistema de usuarios para la plataforma, de los wireframes y prototipos a la alta fidelidad, y programé su front-end. Salió a producción en unos seis meses.",
       demo: {
         label: "Flujo de un pedido",
         order: "Pedido #BF-20931",
@@ -168,7 +168,7 @@ export const es: Dictionary = {
       chips: ["React Native", "iOS", "Android", "UX"],
       title: "Motel Now: apps de iOS y Android, de principio a fin",
       description:
-        "Diseñé las interfaces web y las apps móviles. Después programé las apps en React Native y la web con HTML, CSS y JavaScript.",
+        "Diseñé en Figma la app y la web para móvil y escritorio, de los wireframes a prototipos de alta fidelidad. Después programé la web con HTML, CSS y JavaScript, y la app en React Native.",
       demo: {
         label: "Selector de horas",
         question: "¿Cuántas horas te quedas?",
@@ -209,7 +209,7 @@ export const es: Dictionary = {
     eyebrow: "Diseño UI",
     title: "Píxeles,",
     accent: "a diario",
-    lead: "Plumi y Peekapay son dos conceptos fintech que diseñé desde cero, junto con sus retos de Daily UI. Arrastra los frames o haz clic en uno para abrirlo.",
+    lead: "Mandra UI es un UI kit fintech que diseñé y publiqué. Plumi y Peekapay son conceptos fintech que diseñé desde cero, junto con sus retos de Daily UI. Arrastra los frames o haz clic en uno para abrirlo.",
     frames: {
       mandraCover: "Mandra UI - UI kit fintech",
       peekapayCover: "Peekapay - App móvil y marca",

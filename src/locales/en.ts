@@ -6,7 +6,7 @@ const jobs: Record<JobId, JobCopy> = {
     company: "HPA Academy - New Zealand, remote",
     period: "May 2024 - Now",
     description:
-      "I build the mobile and web apps for a long-term client. They store data offline, sync in the background and ship with tested releases.",
+      "I build and maintain the mobile and web apps of an online course platform, and I made them faster across devices, offline and when downloading lessons.",
     badge: "Current",
   },
   beeping: {
@@ -14,7 +14,7 @@ const jobs: Record<JobId, JobCopy> = {
     company: "Beeping - Valencia, Spain",
     period: "Jun 2023 - Sep 2025",
     description:
-      "Promoted three times in 2 years and 4 months, from front-end developer to the link between the dev team and the business. The company sponsored my work visa.",
+      "Promoted three times in 2 years and 4 months, from front-end developer to the link between the dev team and the business. As Scrum Master I led a team of 8.",
     badge: "Promoted ×3",
     steps: [
       { date: "Jun 2023", role: "Semi-Senior Front-End" },
@@ -27,7 +27,7 @@ const jobs: Record<JobId, JobCopy> = {
     role: "Front-End Developer (React)",
     company: "Buydepa - Santiago, Chile",
     period: "Dec 2022 - Apr 2023",
-    description: "Front-end development with React.",
+    description: "I built a property search platform in React from Figma designs, with Tailwind layouts connected to REST APIs.",
     badge: "React",
   },
   motelnow: {
@@ -35,14 +35,14 @@ const jobs: Record<JobId, JobCopy> = {
     company: "Motel Now - Chile",
     period: "Mar 2022 - Dec 2022",
     description:
-      "I designed the web interfaces and the iOS and Android apps, then built them with React Native, HTML, CSS and JavaScript.",
+      "Design and code for the same product: the UX/UI in Figma, then the website and the React Native app.",
     badge: "Design + code",
   },
   forma: {
     role: "UX Designer",
     company: "FORMA - Santiago, Chile",
     period: "Sep 2021 - Feb 2022",
-    description: "Web interface design, logo design and brand manuals.",
+    description: "Wireframes, UX/UI and prototypes, WordPress sites for more than 5 clients, logos and brand manuals.",
     badge: "Design",
   },
   freelance: {
@@ -89,7 +89,7 @@ export const en = {
     eyebrow: "About",
     title: "The short",
     accent: "version",
-    bio: "I'm a front-end and React Native developer, and I design what I build. At Beeping I was promoted three times and the company sponsored my work visa. I take freelance work in any industry, and I'm getting into fintech by designing my own concepts.",
+    bio: "I'm a front-end and React Native developer, and I design what I build. At Beeping I was promoted three times and the company sponsored my work visa. I take freelance work in any industry, and I'm exploring fintech by designing my own concepts and Mandra UI, a free fintech UI kit.",
     awardsLabel: "Scholarships & awards",
     awards: {
       globant: {
@@ -111,10 +111,10 @@ export const en = {
       chips: ["React Native", "Offline-first", "Silverstripe", "JavaScript"],
       title: "HPA Academy: apps for an online course platform",
       description:
-        "HPA teaches automotive courses online, from EFI tuning to engine building. I build and maintain the React Native app, where students download lessons, watch them offline and sign in with no connection. I also work on the web front-end.",
+        "HPA teaches automotive courses online, from EFI tuning to engine building. I build and maintain the React Native app, used by more than 1,000 students, who download lessons, watch them offline and sign in with no connection. I also work on the web front-end.",
       facts: [
         { value: "2024 → now", label: "Remote" },
-        { value: "Code", label: "Mobile app and website" },
+        { value: "1,000+", label: "Students on the app" },
         { value: "Offline-first", label: "Downloads, progress, sign-in" },
       ],
       demo: {
@@ -145,9 +145,9 @@ export const en = {
     },
     beeping: {
       chips: ["SaaS", "UI design", "Front-end", "Scrum"],
-      title: "Beeping Fulfilment: a SaaS for e‑commerce fulfilment",
+      title: "Beeping Fulfilment: a logistics SaaS for online stores",
       description:
-        "I designed the UI and built the front-end of a new user system for the platform, which went live after about six months. During my time there I moved from Semi-Senior Front-End to IT Liaison Manager.",
+        "I designed a new user system for the platform, from wireframes and prototypes to high fidelity, and built its front-end. It went live after about six months.",
       demo: {
         label: "Order pipeline",
         order: "Order #BF-20931",
@@ -168,7 +168,7 @@ export const en = {
       chips: ["React Native", "iOS", "Android", "UX"],
       title: "Motel Now: iOS and Android apps, end to end",
       description:
-        "I designed the web interfaces and the mobile apps, then built the apps in React Native and the web in HTML, CSS and JavaScript.",
+        "I designed the mobile app and the mobile and desktop website in Figma, from wireframes to high-fidelity prototypes. Then I coded the website in HTML, CSS and JavaScript, and built the app in React Native.",
       demo: {
         label: "Booking stepper",
         question: "How long is your stay?",
@@ -209,7 +209,7 @@ export const en = {
     eyebrow: "UI design",
     title: "Pixels,",
     accent: "daily",
-    lead: "Plumi and Peekapay are two fintech concepts I designed from scratch, along with their Daily UI challenges. Drag the frames around, or click one to open it.",
+    lead: "Mandra UI is a fintech UI kit I designed and published. Plumi and Peekapay are fintech concepts I designed from scratch, along with their Daily UI challenges. Drag the frames around, or click one to open it.",
     frames: {
       mandraCover: "Mandra UI - Fintech UI kit",
       peekapayCover: "Peekapay - Mobile app & brand",
