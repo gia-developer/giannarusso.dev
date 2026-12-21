@@ -61,8 +61,8 @@ export const PreviewModal = ({ frame, onClose }: PreviewModalProps) => {
             />
             <div className="flex flex-col justify-center gap-3 sm:flex-row">
               {frame.link && (
-                <LinkButton href={frame.link} target="_blank" rel="noreferrer">
-                  {copy.viewOnBehance}
+                <LinkButton href={frame.link.href} target="_blank" rel="noreferrer">
+                  {copy.viewOn[frame.link.source]}
                 </LinkButton>
               )}
               <Button variant="secondary" icon="×" onClick={onClose}>

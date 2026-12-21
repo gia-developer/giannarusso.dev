@@ -124,7 +124,7 @@ export const CanvasBoard = ({ desktop, onOpen }: CanvasBoardProps) => {
       ref={boardRef}
       onPointerDown={handleBoardDown}
       onPointerMove={handleBoardMove}
-      className={`canvas-grid group/board relative mt-9 h-[600px] overflow-hidden rounded-[32px] border border-ink-100 lg:mt-14 lg:h-[680px] lg:cursor-none ${tool === "hand" ? "touch-none" : "touch-pan-y"}`}
+      className={`canvas-grid group/board relative mt-9 h-[720px] overflow-hidden rounded-[32px] border border-ink-100 lg:mt-14 lg:h-[680px] lg:cursor-none ${tool === "hand" ? "touch-none" : "touch-pan-y"}`}
     >
       <div
         className={`absolute inset-0 origin-top-left ${panning ? "" : "transition-transform duration-300 ease-soft"}`}
