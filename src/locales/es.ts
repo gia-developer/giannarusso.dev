@@ -209,13 +209,13 @@ export const es: Dictionary = {
     eyebrow: "Diseño UI",
     title: "Píxeles,",
     accent: "a diario",
-    lead: "Mandra UI es un UI kit fintech que diseñé y publiqué. Plumi y Peekapay son conceptos fintech que diseñé desde cero, junto con sus retos de Daily UI. Arrastra los frames o haz clic en uno para abrirlo.",
+    lead: "Mandra UI es un UI kit fintech que diseñé y publiqué. Plumi, Peekapay y Lumo son conceptos que diseñé desde cero. Los casos de estudio se abren en Behance y los diseños en X. Arrastra los frames o haz clic en uno para abrirlo.",
     frames: {
-      mandraCover: "Mandra UI - UI kit fintech",
-      peekapayCover: "Peekapay - App móvil y marca",
-      peekapaySignup: "Peekapay - Daily UI 001 - Registro",
-      plumiCheckout: "Plumi - Daily UI 002 - Checkout",
-      peekapayPeek: "Peekapay - Peek to pay",
+      mandraCover: "Caso de estudio: Mandra UI, UI kit fintech",
+      peekapayCover: "Caso de estudio: app y marca de Peekapay",
+      plumiCheckout: "Caso de estudio: checkout y marca de Plumi",
+      peekapayPeek: "Diseño: Peekapay, peek to pay",
+      lumoCover: "Diseño: Lumo, app de ahorro",
     },
     tools: { move: "Mover", hand: "Mano", comment: "Comentar" },
     hints: {
@@ -229,7 +229,7 @@ export const es: Dictionary = {
     zoomIn: "Acercar",
     zoomOut: "Alejar",
     resetView: "Restablecer vista",
-    viewOnBehance: "Ver en Behance",
+    viewOn: { behance: "Ver en Behance", x: "Ver en X" },
     close: "Cerrar",
   },
   contact: {

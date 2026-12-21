@@ -49,10 +49,17 @@ export type FramePlacement = {
   rotation: number;
 };
 
+export type FrameLinkSource = "behance" | "x";
+
+export type FrameLink = {
+  href: string;
+  source: FrameLinkSource;
+};
+
 export type DesignFrame = {
-  id: "mandraCover" | "peekapayCover" | "peekapaySignup" | "plumiCheckout" | "peekapayPeek";
+  id: "mandraCover" | "plumiCheckout" | "peekapayCover" | "peekapayPeek" | "lumoCover";
   image: string;
-  link: string | null;
+  link: FrameLink | null;
   width: number;
   height: number;
   desktop: FramePlacement;

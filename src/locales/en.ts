@@ -209,13 +209,13 @@ export const en = {
     eyebrow: "UI design",
     title: "Pixels,",
     accent: "daily",
-    lead: "Mandra UI is a fintech UI kit I designed and published. Plumi and Peekapay are fintech concepts I designed from scratch, along with their Daily UI challenges. Drag the frames around, or click one to open it.",
+    lead: "Mandra UI is a fintech UI kit I designed and published. Plumi, Peekapay and Lumo are concepts I designed from scratch. Case studies open on Behance and designs on X. Drag the frames around, or click one to open it.",
     frames: {
-      mandraCover: "Mandra UI - Fintech UI kit",
-      peekapayCover: "Peekapay - Mobile app & brand",
-      peekapaySignup: "Peekapay - Daily UI 001 - Sign up",
-      plumiCheckout: "Plumi - Daily UI 002 - Checkout",
-      peekapayPeek: "Peekapay - Peek to pay",
+      mandraCover: "Case study: Mandra UI, fintech UI kit",
+      peekapayCover: "Case study: Peekapay app and brand",
+      plumiCheckout: "Case study: Plumi checkout and brand",
+      peekapayPeek: "Design: Peekapay, peek to pay",
+      lumoCover: "Design: Lumo, savings app",
     },
     tools: { move: "Move", hand: "Hand", comment: "Comment" },
     hints: {
@@ -229,7 +229,7 @@ export const en = {
     zoomIn: "Zoom in",
     zoomOut: "Zoom out",
     resetView: "Reset view",
-    viewOnBehance: "View on Behance",
+    viewOn: { behance: "View on Behance", x: "View on X" },
     close: "Close",
   },
   contact: {
